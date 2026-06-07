@@ -4,7 +4,7 @@
 <head>
   <meta charset="utf-8">
   <meta content="width=device-width, initial-scale=1.0" name="viewport">
-  <title>Portfolio - Nguyễn Minh Sơn</title>
+  <title>Portfolio - Trần Bảo Châu</title>
   <meta content="" name="description">
   <meta content="" name="keywords">
 
@@ -13,7 +13,7 @@
 
   <link href="https://fonts.googleapis.com" rel="preconnect">
   <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
 
   <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
   <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
@@ -22,19 +22,113 @@
   <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
 
   <link href="assets/css/main.css" rel="stylesheet">
+
+  <!-- CUSTOM THEME OVERRIDES: Dark Mode, Brick Red, Mustard Yellow -->
+  <style>
+    :root {
+      --bg-charcoal: #1a1a1a;
+      --bg-darker: #121212;
+      --surface-color: #242424;
+      --text-offwhite: #e0e0e0; 
+      --heading-white: #ffffff;
+      --accent-brick-red: #B22222; 
+      --accent-mustard: #E1AD01; 
+    }
+
+    body, .main, section {
+      background-color: var(--bg-charcoal) !important;
+      color: var(--text-offwhite) !important;
+    }
+
+    h1, h2, h3, h4, h5, h6, .sitename {
+      color: var(--heading-white) !important;
+    }
+
+    /* Accent Colors for Links and Icons */
+    a, .text-primary, .bi-check-circle {
+      color: var(--accent-brick-red) !important;
+      transition: 0.3s;
+    }
+    
+    a:hover {
+      color: var(--accent-mustard) !important;
+    }
+
+    /* Sidebar/Header */
+    .header {
+      background-color: var(--bg-darker) !important;
+      border-right: 1px solid #333;
+    }
+
+    .navmenu a {
+      color: #a0a0a0 !important;
+    }
+
+    .navmenu a:hover, .navmenu .active, .navmenu .active i {
+      color: var(--accent-brick-red) !important;
+    }
+
+    .navmenu i {
+      color: #a0a0a0;
+    }
+
+    /* Hero Section */
+    .hero.dark-background {
+      background-color: var(--bg-darker) !important;
+    }
+    
+    .hero .typed-cursor {
+      color: var(--accent-mustard) !important;
+    }
+
+    /* About Section Enhancements */
+    .about ul li i {
+      color: var(--accent-mustard) !important;
+    }
+
+    /* Portfolio Cards */
+    .portfolio-info {
+      background-color: var(--surface-color) !important;
+      border-top: 2px solid var(--accent-brick-red);
+    }
+    
+    .portfolio-info h4 {
+      color: var(--accent-mustard) !important;
+    }
+
+    .portfolio-info p {
+      color: var(--text-offwhite) !important;
+    }
+
+    /* Summary Section Enhancements */
+    .summary .fw-bold span {
+      color: var(--accent-mustard) !important;
+    }
+
+    .summary h4 {
+      color: var(--heading-white) !important;
+    }
+
+    .custom-avatar {
+      aspect-ratio: 1 / 1; /* Ép tỷ lệ khung hình thành 1:1 (hình vuông) */
+      object-fit: cover; /* Cắt cúp ảnh tự động để không bị méo hình */
+      border: 3px solid var(--accent-brick-red) !important; /* Làm viền dày dặn hơn */
+      box-shadow: 0 4px 15px rgba(178, 34, 34, 0.2); /* Thêm chút bóng mờ màu đỏ gạch để avatar hòa hợp với nền tổi */
+    }
+  </style>
 </head>
 
 <body class="index-page">
 
-  <header id="header" class="header dark-background d-flex flex-column">
+  <header id="header" class="header d-flex flex-column">
     <i class="header-toggle d-xl-none bi bi-list"></i>
 
     <div class="profile-img">
-      <img src="index/avatar.jpg" alt="" class="img-fluid rounded-circle">
+      <img src="index/ava.jpg" alt="" class="img-fluid rounded-circle custom-avatar">
     </div>
 
     <a href="index.html" class="logo d-flex align-items-center justify-content-center">
-      <h1 class="sitename">Nguyễn Minh Sơn</h1>
+      <h1 class="sitename">Trần Bảo Châu</h1>
     </a>
 
     <nav id="navmenu" class="navmenu">
@@ -51,9 +145,9 @@
   <main class="main">
 
     <section id="hero" class="hero section dark-background">
-      <img src="index/avatar.jpg" alt="" data-aos="fade-in" class="">
+      <img src="index/avatar.jpg" alt="" data-aos="fade-in" class="" style="opacity: 0.4;">
       <div class="container" data-aos="fade-up" data-aos-delay="100">
-        <h2>Nguyễn Minh Sơn</h2>
+        <h2>Trần Bảo Châu</h2>
         <p>Mình là <span class="typed" data-typed-items="ISer">ISer</span><span class="typed-cursor typed-cursor--blink" aria-hidden="true"></span><span class="typed-cursor typed-cursor--blink" aria-hidden="true"></span></p>
       </div>
     </section>
@@ -61,34 +155,34 @@
     <section id="about" class="about section">
       <div class="container section-title" data-aos="fade-up">
         <h2>Giới thiệu</h2>
-        <p>Mình là Nguyễn Minh Sơn, một sinh viên ngành Kinh doanh số luôn tràn đầy năng lượng với sở thích đọc sách và khám phá mọi thứ. Với mình, mỗi trang sách hay chuyến đi đều là một bài học giúp nuôi dưỡng tư duy sáng tạo và sự nhạy bén cần thiết cho công việc sau này. Mình đang nỗ lực phát triển bản thân để trở thành một chuyên gia trong lĩnh vực số, sẵn sàng mang đến những giá trị thực tế và bứt phá trong tương lai!</p>
+        <p>Mình là Trần Bảo Châu, một sinh viên ngành Kinh doanh số luôn tràn đầy năng lượng và mang trong mình tư duy phóng khoáng. Mình không bao giờ ngại thể hiện cái tôi khác biệt và luôn tìm cách thổi hồn sự phá cách vào từng trải nghiệm cá nhân. Cùng với niềm đam mê dịch chuyển và khao khát khám phá thế giới, mình nhận ra rằng mỗi chuyến đi đều là những bài học tuyệt vời. Mình đang nỗ lực phát triển bản thân mỗi ngày, mang chính sự mạnh mẽ, tự tin trong phong cách sống vào công việc để trở thành một chuyên gia trong lĩnh vực số, sẵn sàng kiến tạo những giá trị thực tế và bứt phá mọi giới hạn trong tương lai!</p>
       </div>
       
       <div class="container" data-aos="fade-up" data-aos-delay="100">
         <div class="row gy-4 justify-content-center">
           <div class="col-lg-4">
-            <img src="index/avatar.jpg" class="img-fluid" alt="">
+            <img src="index/ava.jpg" class="img-fluid rounded shadow-lg" alt="">
           </div>
           <div class="col-lg-8 content">
             <h2>Một chút về mình</h2>
-            <p class="fst-italic py-3">
-              "Đừng đi theo con đường đã vạch sẵn, hãy đi vào nơi chưa có lối mòn và để lại dấu chân của bạn." — Ralph Waldo Emerson
+            <p class="fst-italic py-3" style="border-left: 4px solid var(--accent-brick-red); padding-left: 15px; margin-left: 15px;">
+              "Nếu cuộc đời ném cho bạn những quả chanh, hãy đòi thêm muối và một chút rượu Tequila."
             </p>
-            <div class="row">
+            <div class="row mt-4">
               <div class="col-lg-6">
-                <ul>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Ngày sinh:</strong> <span>09/06/2007</span></li>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Mã sinh viên:</strong> <span>25070561</span></li>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Điện thoại:</strong> <span>0978611218</span></li>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Nơi ở:</strong> <span>Hà Nội, Việt Nam</span></li>
+                <ul class="list-unstyled">
+                  <li class="mb-3"><i class="bi bi-chevron-right"></i> <strong style="color: var(--heading-white);">Ngày sinh:</strong> <span>04/10/2005</span></li>
+                  <li class="mb-3"><i class="bi bi-chevron-right"></i> <strong style="color: var(--heading-white);">Mã sinh viên:</strong> <span>25070611</span></li>
+                  <li class="mb-3"><i class="bi bi-chevron-right"></i> <strong style="color: var(--heading-white);">Điện thoại:</strong> <span>0934542005</span></li>
+                  <li class="mb-3"><i class="bi bi-chevron-right"></i> <strong style="color: var(--heading-white);">Nơi ở:</strong> <span>Hà Nội, Việt Nam</span></li>
                 </ul>
               </div>
               <div class="col-lg-6">
-                <ul>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Tuổi:</strong> <span>18</span></li>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Email:</strong> <span>25070561@vnu.edu.vn</span></li>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Ngành học:</strong> <span>Kinh doanh số</span></li>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Trường:</strong> <span>Trường Quốc tế - ĐHQGHN</span></li>
+                <ul class="list-unstyled">
+                  <li class="mb-3"><i class="bi bi-chevron-right"></i> <strong style="color: var(--heading-white);">Tuổi:</strong> <span>21</span></li>
+                  <li class="mb-3"><i class="bi bi-chevron-right"></i> <strong style="color: var(--heading-white);">Email:</strong> <span>25070611@vnu.edu.vn</span></li>
+                  <li class="mb-3"><i class="bi bi-chevron-right"></i> <strong style="color: var(--heading-white);">Ngành học:</strong> <span>Kinh doanh số</span></li>
+                  <li class="mb-3"><i class="bi bi-chevron-right"></i> <strong style="color: var(--heading-white);">Trường:</strong> <span>Trường Quốc tế - ĐHQGHN</span></li>
                 </ul>
               </div>
             </div>
@@ -105,25 +199,25 @@
         <div class="row gy-4 justify-content-center">
           <div class="col-lg-12 content">
             <p class="fst-italic mb-4">
-              Trang Portfolio này được xây dựng với mục đích ghi lại hành trình học tập và rèn luyện các kỹ năng số thiết yếu. Đây không chỉ là nơi lưu giữ những sản phẩm thực hành cá nhân, mà còn là bước khởi đầu trong việc ứng dụng công nghệ để giải quyết các bài toán thực tiễn. Xuyên suốt quá trình phát triển dự án, mình luôn hướng tới các mục tiêu trọng tâm:
+              Chào mừng bạn đã ghé thăm trang Portfolio của mình! Đây không chỉ đơn thuần là nơi lưu trữ bài tập, mà mình muốn nó trở thành một "cuốn nhật ký hành trình" – nơi ghi lại quá trình mình khám phá, học hỏi và làm chủ những kỹ năng số thiết yếu. Đây chính là bước đệm đầu tiên để mình bắt đầu ứng dụng công nghệ vào việc giải quyết những bài toán thực tiễn trong cuộc sống. Trong suốt quá trình xây dựng dự án này, mình luôn hướng tới 3 mục tiêu trọng tâm:
             </p>
             <ul class="list-unstyled">
-              <li class="d-flex align-items-start mb-3">
-                <i class="bi bi-check-circle text-primary fs-5 me-3"></i>
+              <li class="d-flex align-items-start mb-4 bg-dark p-3 rounded shadow-sm">
+                <i class="bi bi-check-circle fs-4 me-3"></i>
                 <div>
-                  <strong>Thể hiện các kỹ năng số đã học:</strong> Trình bày và chứng minh khả năng làm chủ các công cụ công nghệ và tư duy AI thông qua các dự án thực tế trong môn học.
+                  <strong style="color: var(--heading-white); font-size: 1.1rem;">Showcase năng lực số:</strong> Mình không muốn biến Portfolio thành một danh sách liệt kê khô khan. Thay vào đó, mình hy vọng đây là nơi để các dự án thực tế "tự kể câu chuyện" về cách mình đã ứng dụng tư duy AI và các công cụ công nghệ để giải quyết vấn đề một cách hiệu quả nhất.
                 </div>
               </li>
-              <li class="d-flex align-items-start mb-3">
-                <i class="bi bi-check-circle text-primary fs-5 me-3"></i>
+              <li class="d-flex align-items-start mb-4 bg-dark p-3 rounded shadow-sm">
+                <i class="bi bi-check-circle fs-4 me-3"></i>
                 <div>
-                  <strong>Lưu trữ sản phẩm cá nhân để dễ dàng truy cập và chia sẻ:</strong> Xây dựng một không gian số tập trung, giúp mình quản lý khoa học các sản phẩm học tập và sẵn sàng chia sẻ kết quả với mọi người.
+                  <strong style="color: var(--heading-white); font-size: 1.1rem;">Kho lưu trữ cá nhân thông minh:</strong> Thay vì để các sản phẩm học tập nằm rải rác, mình xây dựng Portfolio như một "ngân hàng kiến thức" được sắp xếp khoa học. Điều này không chỉ giúp mình dễ dàng tra cứu, hệ thống hóa lại kiến thức, mà còn tạo điều kiện để mình chia sẻ những thành quả của bản thân đến với bạn bè và cộng đồng.
                 </div>
               </li>
-              <li class="d-flex align-items-start">
-                <i class="bi bi-check-circle text-primary fs-5 me-3"></i>
+              <li class="d-flex align-items-start bg-dark p-3 rounded shadow-sm">
+                <i class="bi bi-check-circle fs-4 me-3"></i>
                 <div>
-                  <strong>Định hình dấu ấn chuyên môn:</strong> Kết nối các kiến thức đã tiếp thu để hình thành tư duy chuyên biệt của một sinh viên ngành Kinh doanh số, tạo bước đệm vững chắc cho sự phát triển nghề nghiệp sau này.
+                  <strong style="color: var(--heading-white); font-size: 1.1rem;">Định hình bản sắc chuyên môn:</strong> Với mình, đây chính là những viên gạch đầu tiên để khẳng định tư duy của một sinh viên ngành Kinh doanh số. Bằng cách chắt lọc và kết nối những mảnh ghép kiến thức đã học, mình đang từng bước xây dựng một "tầm nhìn" cá nhân, tạo bệ phóng vững chắc để tự tin hơn khi bước vào thị trường lao động trong tương lai.
                 </div>
               </li>
             </ul>
@@ -142,79 +236,79 @@
           <div class="row gy-4 isotope-container" data-aos="fade-up" data-aos-delay="200">
 
             <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-app">
-              <div class="portfolio-content h-100">
+              <div class="portfolio-content h-100 rounded overflow-hidden shadow">
                 <a href="du-an-1.html">
-                  <img src="index/1.png" class="img-fluid" alt="">
+                  <img src="index/1.png" class="img-fluid w-100" alt="">
                 </a>
-                <div class="portfolio-info text-center d-flex flex-column justify-content-center align-items-center">
+                <div class="portfolio-info text-center d-flex flex-column justify-content-center align-items-center p-4">
                   <h4 class="mb-2">Dự án 1</h4>
                   <p class="mb-3">Máy tính và các thiết bị ngoại vi</p>
-                  <a href="du-an-1.html" title="Xem chi tiết" class="details-link" style="position: static !important; display: inline-block;"><i class="bi bi-link-45deg"></i></a>
+                  <a href="du-an-1.html" title="Xem chi tiết" class="details-link fs-4" style="position: static !important; display: inline-block;"><i class="bi bi-link-45deg"></i></a>
                 </div>
               </div>
             </div>
 
             <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-product">
-              <div class="portfolio-content h-100">
+              <div class="portfolio-content h-100 rounded overflow-hidden shadow">
                 <a href="du-an-2.html">
-                  <img src="index/2.png" class="img-fluid" alt="">
+                  <img src="index/2.png" class="img-fluid w-100" alt="">
                 </a>
-                <div class="portfolio-info text-center d-flex flex-column justify-content-center align-items-center">
+                <div class="portfolio-info text-center d-flex flex-column justify-content-center align-items-center p-4">
                   <h4 class="mb-2">Dự án 2</h4>
                   <p class="mb-3">Khai thác dữ liệu và thông tin</p>
-                  <a href="du-an-2.html" title="Xem chi tiết" class="details-link" style="position: static !important; display: inline-block;"><i class="bi bi-link-45deg"></i></a>
+                  <a href="du-an-2.html" title="Xem chi tiết" class="details-link fs-4" style="position: static !important; display: inline-block;"><i class="bi bi-link-45deg"></i></a>
                 </div>
               </div>
             </div>
 
             <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-branding">
-              <div class="portfolio-content h-100">
+              <div class="portfolio-content h-100 rounded overflow-hidden shadow">
                 <a href="du-an-3.html">
-                  <img src="index/3.png" class="img-fluid" alt="">
+                  <img src="index/3.png" class="img-fluid w-100" alt="">
                 </a>
-                <div class="portfolio-info text-center d-flex flex-column justify-content-center align-items-center">
+                <div class="portfolio-info text-center d-flex flex-column justify-content-center align-items-center p-4">
                   <h4 class="mb-2">Dự án 3</h4>
                   <p class="mb-3">Tổng quan về trí tuệ nhân tạo</p>
-                  <a href="du-an-3.html" title="Xem chi tiết" class="details-link" style="position: static !important; display: inline-block;"><i class="bi bi-link-45deg"></i></a>
+                  <a href="du-an-3.html" title="Xem chi tiết" class="details-link fs-4" style="position: static !important; display: inline-block;"><i class="bi bi-link-45deg"></i></a>
                 </div>
               </div>
             </div> 
 
             <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-app">
-              <div class="portfolio-content h-100">
+              <div class="portfolio-content h-100 rounded overflow-hidden shadow">
                 <a href="du-an-4.html">
-                  <img src="index/4.png" class="img-fluid" alt="">
+                  <img src="index/4.png" class="img-fluid w-100" alt="">
                 </a>
-                <div class="portfolio-info text-center d-flex flex-column justify-content-center align-items-center">
+                <div class="portfolio-info text-center d-flex flex-column justify-content-center align-items-center p-4">
                   <h4 class="mb-2">Dự án 4</h4>
                   <p class="mb-3">Giao tiếp và hợp tác trong môi trường số</p>
-                  <a href="du-an-4.html" title="Xem chi tiết" class="details-link" style="position: static !important; display: inline-block;"><i class="bi bi-link-45deg"></i></a>
+                  <a href="du-an-4.html" title="Xem chi tiết" class="details-link fs-4" style="position: static !important; display: inline-block;"><i class="bi bi-link-45deg"></i></a>
                 </div>
               </div>
             </div>
 
             <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-app">
-              <div class="portfolio-content h-100">
+              <div class="portfolio-content h-100 rounded overflow-hidden shadow">
                 <a href="du-an-5.html">
-                  <img src="index/5.png" class="img-fluid" alt=""> 
+                  <img src="index/5.png" class="img-fluid w-100" alt="">
                 </a>
-                <div class="portfolio-info text-center d-flex flex-column justify-content-center align-items-center">
+                <div class="portfolio-info text-center d-flex flex-column justify-content-center align-items-center p-4">
                   <h4 class="mb-2">Dự án 5</h4>
                   <p class="mb-3">Sáng tạo nội dung số</p>
-                  <a href="du-an-5.html" title="Xem chi tiết" class="details-link" style="position: static !important; display: inline-block;"><i class="bi bi-link-45deg"></i></a>
+                  <a href="du-an-5.html" title="Xem chi tiết" class="details-link fs-4" style="position: static !important; display: inline-block;"><i class="bi bi-link-45deg"></i></a>
                 </div>
               </div>
             </div>
 
             <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-product">
-              <div class="portfolio-content h-100">
+              <div class="portfolio-content h-100 rounded overflow-hidden shadow">
                 <a href="du-an-6.html">
-                  <img src="index/6.png" class="img-fluid" alt=""> 
+                  <img src="index/6.png" class="img-fluid w-100" alt="">
                 </a>
-                <div class="portfolio-info text-center d-flex flex-column justify-content-center align-items-center">
+                <div class="portfolio-info text-center d-flex flex-column justify-content-center align-items-center p-4">
                   <h4 class="mb-2">Dự án 6</h4>
                   <p class="mb-3">An toàn và liêm chính học thuật trong môi trường số</p>
-                  <a href="du-an-6.html" title="Xem chi tiết" class="details-link" style="position: static !important; display: inline-block;"><i class="bi bi-link-45deg"></i></a>
+                  <a href="du-an-6.html" title="Xem chi tiết" class="details-link fs-4" style="position: static !important; display: inline-block;"><i class="bi bi-link-45deg"></i></a>
                 </div>
               </div>
             </div>
@@ -224,7 +318,7 @@
       </div>
     </section>
 
-    <section id="summary" class="about section">
+    <section id="summary" class="summary section">
       <div class="container section-title" data-aos="fade-up">
         <h2>Tổng kết</h2>
         <p>Tổng kết hành trình xây dựng Portfolio</p>
@@ -233,24 +327,24 @@
         <div class="row gy-4 justify-content-center">
           <div class="col-lg-12 content">
             
-            <div class="mb-4">
-              <h4 class="fw-bold mb-3"><span class="text-primary me-2">1.</span>Những trải nghiệm và thách thức trong quá trình thực hiện</h4>
-              <p>
-                Hành trình xây dựng Portfolio này đối với mình không chỉ đơn thuần là hoàn thiện một bài tập, mà là một quá trình "số hóa" tư duy cá nhân. Thách thức lớn nhất mình gặp phải chính là việc biến những kiến thức rời rạc về công nghệ và AI trở nên mạch lạc, logic trên một không gian số. Việc lựa chọn, chắt lọc những sản phẩm tâm đắc nhất đã buộc mình phải nhìn nhận lại toàn bộ quá trình làm việc, từ đó nhận ra những khoảng trống trong tư duy thiết kế và cách trình bày thông tin một cách chuyên nghiệp.
+            <div class="mb-5 bg-dark p-4 rounded shadow-sm border-start border-4 border-primary">
+              <h4 class="fw-bold mb-3"><span class="me-2">1.</span>Những trải nghiệm và thách thức trong quá trình thực hiện</h4>
+              <p style="line-height: 1.8;">
+                Quá trình tạo lập Portfolio này đối với mình vượt xa khuôn khổ của một bài kiểm tra thông thường; đó thực sự là bước chuyển đổi tư duy cá nhân lên môi trường số. Rào cản lớn nhất mà mình phải đối mặt là làm thế nào để xâu chuỗi các mảng kiến thức công nghệ và AI vốn phân tán thành một luồng thông tin mạch lạc, có tính liên kết chặt chẽ trên nền tảng trực tuyến. Việc phải chọn lọc ra những dự án ưng ý nhất cũng là cơ hội để mình tự đánh giá lại toàn diện phương pháp làm việc, qua đó phát hiện và bù đắp những thiếu sót trong thẩm mỹ thiết kế lẫn kỹ năng biểu đạt thông tin chuyên nghiệp.
               </p>
             </div>
 
-            <div class="mb-4">
-              <h4 class="fw-bold mb-3"><span class="text-primary me-2">2.</span>Kỹ năng quan trọng nhất đã đạt được</h4>
-              <p>
-                Thông qua quá trình tự tay xây dựng Portfolio, mình đã rèn luyện được tư duy hệ thống hóa và khả năng quản trị sản phẩm số. Mình học được cách ứng dụng các công cụ công nghệ để tối ưu hóa trải nghiệm người dùng ngay trên trang cá nhân của mình. Đặc biệt, việc ứng dụng AI một cách có trách nhiệm trong quá trình thiết kế và soạn thảo nội dung đã giúp mình làm chủ được cách khai thác sức mạnh công nghệ mà vẫn giữ được sự minh bạch và liêm chính trong học thuật.
+            <div class="mb-5 bg-dark p-4 rounded shadow-sm border-start border-4 border-primary">
+              <h4 class="fw-bold mb-3"><span class="me-2">2.</span>Kỹ năng quan trọng nhất đã đạt được</h4>
+              <p style="line-height: 1.8;">
+                Từ việc tự mình triển khai Portfolio từ con số không, mình đã rèn giũa được tư duy sắp xếp hệ thống và nâng cao kỹ năng quản lý dự án số. Mình đã biết cách khai thác các nền tảng công nghệ nhằm mang lại trải nghiệm mượt mà, tối ưu nhất cho người xem ngay trên không gian lưu trữ cá nhân. Hơn thế nữa, việc tích hợp AI một cách có ý thức trong khâu định hình thiết kế và sáng tạo nội dung đã giúp mình tận dụng triệt để sức mạnh của công nghệ số, đồng thời vẫn tuân thủ nghiêm ngặt tính nguyên bản và đạo đức học thuật.
               </p>
             </div>
 
-            <div>
-              <h4 class="fw-bold mb-3"><span class="text-primary me-2">3.</span>Những điểm tâm đắc và bài học kinh nghiệm</h4>
-              <p>
-                Điểm mình cảm thấy tâm đắc nhất chính là sự "trưởng thành" trong cách làm việc; từ việc loay hoay trong khâu cấu trúc thông tin, mình đã dần biết cách sắp xếp nội dung sao cho có chiều sâu và phân tích được giá trị của từng kỹ năng đã áp dụng. Những khó khăn trong việc vận hành các công cụ số chính là bài học quý giá nhất, giúp mình hiểu rằng công nghệ chỉ là phương tiện, còn tư duy giải quyết vấn đề và sự kiên trì trong việc hoàn thiện chi tiết mới là thứ tạo nên giá trị khác biệt cho một sản phẩm số.
+            <div class="bg-dark p-4 rounded shadow-sm border-start border-4 border-primary">
+              <h4 class="fw-bold mb-3"><span class="me-2">3.</span>Những điểm tâm đắc và bài học kinh nghiệm</h4>
+              <p style="line-height: 1.8; margin-bottom: 0;">
+                Điều khiến mình tự hào nhất sau dự án này là sự thăng hạng rõ rệt trong kỹ năng tổ chức công việc. Từ chỗ bối rối khi phân bổ thông tin, mình đã thành thạo trong việc xây dựng luồng nội dung có chiều sâu, đồng thời làm nổi bật được giá trị thực tiễn của từng bộ kỹ năng mình sở hữu. Những trở ngại khi thao tác trên các phần mềm không chỉ là thử thách mà còn là bài học xương máu: công nghệ suy cho cùng chỉ là công cụ hỗ trợ, chính khả năng nhạy bén xử lý vấn đề và sự tỉ mỉ, kiên nhẫn trau chuốt đến từng chi tiết mới là yếu tố cốt lõi làm nên sức hút và giá trị thực sự cho một sản phẩm số.
               </p>
             </div>
 
@@ -261,10 +355,10 @@
 
   </main>
 
-  <footer id="footer" class="footer position-relative light-background">
+  <footer id="footer" class="footer position-relative light-background" style="background-color: var(--bg-darker) !important; border-top: 1px solid #333;">
   </footer>
 
-  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center" style="background-color: var(--accent-brick-red);"><i class="bi bi-arrow-up-short" style="color: #fff;"></i></a>
 
   <div id="preloader"></div>
 

@@ -4,7 +4,7 @@
 <head>
   <meta charset="utf-8">
   <meta content="width=device-width, initial-scale=1.0" name="viewport">
-  <title>Báo cáo 5 - Portfolio</title>
+  <title>Báo cáo 5 - Portfolio - Trần Bảo Châu</title>
   <meta content="" name="description">
   <meta content="" name="keywords">
 
@@ -22,17 +22,59 @@
   <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
 
   <link href="assets/css/main.css" rel="stylesheet">
+
+  <!-- CUSTOM THEME OVERRIDES -->
+  <style>
+    :root {
+      --sidebar-bg: #121212;
+      --sidebar-text: #a0a0a0;
+      --main-bg: #ffffff;
+      --main-surface: #f8f9fa; 
+      --text-dark: #333333;
+      --heading-dark: #222222;
+      --accent-primary: #B22222; 
+      --accent-secondary: #E1AD01; 
+    }
+
+    body { background-color: var(--main-bg) !important; color: var(--text-dark) !important; font-size: 17px !important; }
+    p, li { font-size: 1.05rem !important; }
+    
+    .header { background-color: var(--sidebar-bg) !important; border-right: 1px solid #2a2a2a; }
+    .header .sitename { color: #ffffff !important; }
+    .navmenu a, .navmenu i { color: var(--sidebar-text) !important; }
+    .navmenu a:hover, .navmenu .active, .navmenu .active i { color: var(--accent-primary) !important; }
+
+    .main, section { background-color: var(--main-bg) !important; color: var(--text-dark) !important; }
+    .main h1, .main h2, .main h3, .main h4, .main h5, .main h6 { color: var(--heading-dark) !important; }
+    
+    .page-title { background-color: var(--main-surface) !important; border-bottom: 1px solid #eaeaea; }
+    .page-title h1, .breadcrumbs a, .breadcrumbs li { color: var(--heading-dark) !important; }
+    .breadcrumbs .current { color: var(--accent-primary) !important; }
+    
+    .card, .portfolio-info, .bg-light { background-color: var(--main-surface) !important; border: 1px solid #eaeaea !important; color: var(--text-dark) !important; }
+    .portfolio-info { border-top: 4px solid var(--accent-primary) !important; }
+    
+    a, .text-primary, .bi-check-circle-fill, .bi-tools, .bi-chat-left-dots, .bi-palette, .bi-card-image { color: var(--accent-primary) !important; transition: 0.3s; }
+    a:hover { color: #8B0000 !important; }
+    .badge { background-color: var(--accent-primary) !important; color: #fff !important; }
+    
+    .table-dark { background-color: var(--heading-dark) !important; }
+    .table-dark th { color: var(--accent-secondary) !important; border-color: #444 !important; }
+    
+    .custom-avatar { aspect-ratio: 1 / 1; object-fit: cover; border: 3px solid var(--accent-primary) !important; box-shadow: 0 4px 15px rgba(178, 34, 34, 0.3); }
+    .img-box { border-radius: 8px; border: 1px solid #eee; padding: 10px; background: #fff; box-shadow: 0 4px 10px rgba(0,0,0,0.05); margin-bottom: 20px; }
+  </style>
 </head>
 
 <body class="portfolio-details-page">
 
-  <header id="header" class="header dark-background d-flex flex-column">
+  <header id="header" class="header d-flex flex-column">
     <i class="header-toggle d-xl-none bi bi-list"></i>
     <div class="profile-img">
-      <img src="index/avatar.jpg" alt="" class="img-fluid rounded-circle">
+      <img src="index/avatar.jpg" alt="" class="img-fluid rounded-circle custom-avatar">
     </div>
     <a href="index.html" class="logo d-flex align-items-center justify-content-center">
-      <h1 class="sitename">Nguyễn Minh Sơn</h1>
+      <h1 class="sitename">Trần Bảo Châu</h1>
     </a>
     <nav id="navmenu" class="navmenu">
       <ul>
@@ -47,7 +89,7 @@
 
   <main class="main">
 
-    <div class="page-title dark-background">
+    <div class="page-title">
       <div class="container d-lg-flex justify-content-between align-items-center">
         <h1 class="mb-2 mb-lg-0">Chi tiết Báo cáo</h1>
         <nav class="breadcrumbs">
@@ -61,105 +103,77 @@
     </div>
     
     <section id="portfolio-details" class="portfolio-details section">
-      <div class="container" data-aos="fade-up" data-aos-delay="100">
+      <div class="container">
 
         <div class="row gy-4 mb-5">
           <div class="col-lg-8">
             <h2 class="fw-bold mb-4">Sáng tạo nội dung số</h2>
-            <div class="card border-0 shadow-sm mb-4">
-              <div class="card-body">
-                <h4 class="card-title fw-bold text-primary mb-3"><i class="bi bi-pencil-square me-2"></i>I. Tổng quan dự án</h4>
-                <p class="text-muted">Dự án này là bài tập thực hành sáng tạo nội dung số với chủ đề "Học tập hiệu quả trên đại học". Thay vì thiết kế thủ công toàn bộ, mình đã thực hiện một quy trình hybrid: kết hợp giữa tư duy chủ đạo của sinh viên Kinh doanh số và khả năng xử lý nhanh của AI. Công cụ sử dụng bao gồm ChatGPT (Nội dung), DALL-E (Hình ảnh) và Canva AI (Thiết kế).</p>
-              </div>
+            <div class="card border-0 shadow-sm border-start border-4 border-primary p-4">
+              <p>Trong thời đại công nghệ số, trí tuệ nhân tạo (AI) ngày càng được ứng dụng rộng rãi trong học tập và sáng tạo nội dung. Các công cụ AI tạo sinh giúp người dùng hỗ trợ viết nội dung, thiết kế hình ảnh và xây dựng bài thuyết trình nhanh chóng hơn.</p>
+              <p class="mb-0">Dự án này thực hiện sản phẩm sáng tạo nội dung với chủ đề “Học tập hiệu quả trên đại học” dưới dạng bài thuyết trình kết hợp infographic, ứng dụng 3 công cụ AI: ChatGPT, DALL.E và Canva AI.</p>
             </div>
           </div>
-          
           <div class="col-lg-4">
-            <div class="portfolio-info bg-light rounded-3 p-4 shadow-sm">
+            <div class="portfolio-info p-4 shadow-sm rounded-3">
               <h3 class="border-bottom pb-2 mb-3">Thông tin bài tập</h3>
               <ul class="list-unstyled mb-0">
                 <li class="mb-3"><strong>Bài tập</strong>: Báo cáo 5</li>
                 <li class="mb-3"><strong>Môn học</strong>: Nhập môn CNS&AI</li>
-                <li><strong>Trạng thái</strong>: <span class="badge bg-success">Hoàn thành</span></li>
+                <li><strong>Trạng thái</strong>: <span class="badge">Hoàn thành</span></li>
               </ul>
             </div>
           </div>
         </div>
 
+        <!-- CÔNG CỤ AI -->
         <div class="row gy-4 mb-5">
-          <div class="col-12"><h3 class="fw-bold mb-4"><i class="bi bi-robot text-primary me-2"></i>II. Công cụ AI tạo văn bản & Hình ảnh</h3></div>
+          <div class="col-12"><h3 class="fw-bold mb-4"><i class="bi bi-tools text-primary me-2"></i>Quá trình sử dụng các công cụ AI</h3></div>
           
           <!-- ChatGPT -->
-          <div class="col-md-6">
-            <div class="card h-100 border-0 shadow-sm">
-              <div class="card-body">
-                <h5 class="fw-bold text-info"><i class="bi bi-chat-text me-2"></i>1. ChatGPT (Content Creator)</h5>
-                <p class="small text-muted">Dàn ý bài thuyết trình và nội dung infographic.</p>
-                <img src="bc5/image1.png" class="img-fluid rounded border mb-3" alt="Dàn ý ChatGPT">
-                <p class="small"><strong>Quy trình xử lý:</strong> Sau khi nhận output từ AI, mình đã thực hiện biên tập lại: cắt tỉa các phần rườm rà, thêm vào các ví dụ thực tế để tạo cảm giác gần gũi với người xem.</p>
-              </div>
+          <div class="col-md-4">
+            <div class="card h-100 border-0 shadow-sm p-3">
+              <h5 class="fw-bold text-info"><i class="bi bi-chat-left-dots me-2"></i>1. AI tạo văn bản (ChatGPT)</h5>
+              <div class="img-box"><img src="bc5/image1.png" class="img-fluid" alt="ChatGPT"></div>
+              <p class="small text-muted"><strong>Mục đích:</strong> Lên ý tưởng, viết dàn ý bài thuyết trình, nội dung infographic.<br><br><strong>Prompt:</strong> "Hãy lập dàn ý cho bài thuyết trình chủ đề học tập hiệu quả trên đại học dành cho sinh viên năm nhất."<br><br><strong>Chỉnh sửa cá nhân:</strong> Rút gọn nội dung, thêm trải nghiệm tự học, điều chỉnh giọng văn gần gũi.</p>
+            </div>
+          </div>
+          
+          <!-- DALL.E -->
+          <div class="col-md-4">
+            <div class="card h-100 border-0 shadow-sm p-3">
+              <h5 class="fw-bold text-warning"><i class="bi bi-card-image me-2"></i>2. AI tạo hình ảnh (DALL.E)</h5>
+              <div class="img-box"><img src="bc5/image3.png" class="img-fluid" alt="DALL.E"></div>
+              <p class="small text-muted"><strong>Mục đích:</strong> Tạo ảnh minh họa bài thuyết trình.<br><br><strong>Prompt:</strong> "Modern flat illustration of university students studying together in a library, educational infographic style, soft blue tones."<br><br><strong>Chỉnh sửa cá nhân:</strong> Cắt bố cục, điều chỉnh sáng/màu, thêm icon bằng Canva.</p>
             </div>
           </div>
 
-          <!-- DALL-E -->
-          <div class="col-md-6">
-            <div class="card h-100 border-0 shadow-sm">
-              <div class="card-body">
-                <h5 class="fw-bold text-warning"><i class="bi bi-image me-2"></i>2. DALL-E (Visual Concept)</h5>
-                <p class="small text-muted">Tạo minh họa sinh viên học tập trong thư viện.</p>
-                <img src="bc5/image2.png" class="img-fluid rounded border mb-3" alt="Ảnh DALL-E">
-                <p class="small"><strong>Tinh chỉnh:</strong> Ảnh từ AI thường cần "chạm tay" người dùng. Mình đã dùng công cụ thiết kế để điều chỉnh độ bão hòa màu và cắt lại khung hình sao cho đạt chuẩn tỷ lệ Slide 16:9.</p>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Phần 3 mở rộng -->
-        <div class="row gy-4 mb-5">
-          <div class="col-12">
-            <div class="card border-0 shadow-sm border-start border-4 border-success">
-              <div class="card-body p-4">
-                <h3 class="fw-bold text-success mb-3"><i class="bi bi-palette me-2"></i>III. Công cụ AI hỗ trợ thiết kế (Canva AI)</h3>
-                <p class="mb-4">Đây là công cụ mình đặt nhiều tâm huyết nhất để tạo ra sản phẩm cuối cùng. Quy trình mình thực hiện như sau:</p>
-                
-                <div class="row">
-                  <div class="col-lg-6">
-                    <h5 class="fw-bold">Quy trình chuyên sâu:</h5>
-                    <ol>
-                      <li><strong>Magic Design:</strong> Nhập tiêu đề và yêu cầu về phong cách (minimalist), sau đó chọn mẫu gợi ý phù hợp nhất từ AI.</li>
-                      <li><strong>Layout Optimization:</strong> Sử dụng các công cụ căn chỉnh tự động để đảm bảo các khối nội dung không bị rối mắt.</li>
-                      <li><strong>Brand Customization:</strong> Dù AI gợi ý màu xanh trắng, mình đã chỉnh lại theo mã màu nhận diện học thuật, giúp slide trông chuyên nghiệp hơn.</li>
-                      <li><strong>Content Integration:</strong> Nhúng nội dung đã biên tập từ ChatGPT vào khung AI của Canva và chèn thêm ảnh từ DALL-E vào các vị trí "điểm nhìn" (visual focus).</li>
-                    </ol>
-                  </div>
-                  <div class="col-lg-6 text-center">
-                    <img src="bc5/image3.png" class="img-fluid rounded shadow border" alt="Canva Design">
-                    <p class="text-muted small mt-2">Giao diện làm việc tại Canva AI</p>
-                  </div>
-                </div>
-                
-                <div class="alert alert-success mt-4 mb-0">
-                  <h6 class="fw-bold"><i class="bi bi-info-circle me-2"></i>Tư duy thực chiến:</h6>
-                  Sức mạnh của Canva AI không nằm ở việc nó tự làm xong toàn bộ, mà là nó giúp mình <strong>bỏ qua khâu "trắng trang" (blank page syndrome)</strong>. Mình tập trung 80% sức lực vào việc kiểm soát thông tin và trải nghiệm người dùng, còn việc canh lề, phối màu cơ bản đã có AI lo liệu.
-                </div>
-              </div>
+          <!-- CANVA AI -->
+          <div class="col-md-4">
+            <div class="card h-100 border-0 shadow-sm p-3">
+              <h5 class="fw-bold text-success"><i class="bi bi-palette me-2"></i>3. AI hỗ trợ thiết kế (Canva AI)</h5>
+              <div class="img-box"><img src="bc5/image2.png" class="img-fluid" alt="Canva AI"></div>
+              <p class="small text-muted"><strong>Mục đích:</strong> Thiết kế slide/infographic.<br><br><strong>Prompt:</strong> "Create a modern presentation about effective studying at university with minimalist design and blue-white color palette."<br><br><strong>Chỉnh sửa cá nhân:</strong> Thay đổi màu sắc đồng bộ, bổ sung biểu tượng, thêm nội dung thực tế.</p>
             </div>
           </div>
         </div>
 
-        <!-- Đánh giá -->
-        <div class="row gy-4">
-          <div class="col-12"><h3 class="fw-bold mb-4">IV. Đánh giá tổng quát</h3></div>
+        <!-- TABLE -->
+        <div class="row mb-5">
           <div class="col-12">
-            <div class="table-responsive">
-              <table class="table table-bordered text-center align-middle">
+            <h4 class="fw-bold mb-3"><i class="bi bi-table me-2"></i>So sánh các công cụ AI</h4>
+            <div class="table-responsive shadow-sm border rounded">
+              <table class="table table-hover table-bordered align-middle text-center mb-0">
                 <thead class="table-dark">
-                  <tr><th>Công cụ</th><th>Điểm mạnh</th><th>Hạn chế</th></tr>
+                  <tr>
+                    <th class="text-start">Công cụ</th>
+                    <th>Điểm mạnh</th>
+                    <th>Hạn chế</th>
+                  </tr>
                 </thead>
-                <tbody>
-                  <tr><td class="fw-bold">ChatGPT</td><td>Tạo nội dung cực nhanh, dồi dào ý tưởng</td><td>Nội dung dễ bị lặp lại, thiếu chiều sâu</td></tr>
-                  <tr><td class="fw-bold">DALL-E</td><td>Sáng tạo, phong cách nghệ thuật cao</td><td>Chi tiết đôi khi bị biến dạng, khó sửa</td></tr>
-                  <tr><td class="fw-bold">Canva AI</td><td>Tiết kiệm thời gian, template đa dạng</td><td>Tính năng tự động đôi khi "đóng khung" thiết kế</td></tr>
+                <tbody class="bg-white">
+                  <tr><td class="text-start fw-bold">ChatGPT</td><td>Tạo nội dung nhanh, nhiều ý tưởng</td><td>Đôi lúc nội dung còn chung chung</td></tr>
+                  <tr><td class="text-start fw-bold">DALL.E</td><td>Hình ảnh đẹp, sáng tạo</td><td>Có chi tiết chưa đúng mong muốn</td></tr>
+                  <tr><td class="text-start fw-bold">Canva AI</td><td>Thiết kế dễ dùng, tiết kiệm thời gian</td><td>Một số template dễ bị trùng lặp</td></tr>
                 </tbody>
               </table>
             </div>
@@ -171,10 +185,7 @@
   </main>
 
   <footer id="footer" class="footer position-relative light-background"></footer>
-
-  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
-  <div id="preloader"></div>
-
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center" style="background-color: var(--accent-primary);"><i class="bi bi-arrow-up-short" style="color: #fff;"></i></a>
   <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
   <script src="assets/vendor/aos/aos.js"></script>
   <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>

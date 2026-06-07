@@ -4,7 +4,7 @@
 <head>
   <meta charset="utf-8">
   <meta content="width=device-width, initial-scale=1.0" name="viewport">
-  <title>Báo cáo 4 - Portfolio</title>
+  <title>Báo cáo 4 - Portfolio - Trần Bảo Châu</title>
   <meta content="" name="description">
   <meta content="" name="keywords">
 
@@ -22,17 +22,58 @@
   <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
 
   <link href="assets/css/main.css" rel="stylesheet">
+
+  <style>
+    :root {
+      --sidebar-bg: #121212;
+      --sidebar-text: #a0a0a0;
+      --main-bg: #ffffff;
+      --main-surface: #f8f9fa; 
+      --text-dark: #333333;
+      --heading-dark: #222222;
+      --accent-primary: #B22222; 
+      --accent-secondary: #E1AD01; 
+    }
+
+    body { background-color: var(--main-bg) !important; color: var(--text-dark) !important; font-size: 17px !important; }
+    p, li { font-size: 1.05rem !important; }
+    
+    .header { background-color: var(--sidebar-bg) !important; border-right: 1px solid #2a2a2a; }
+    .header .sitename { color: #ffffff !important; }
+    .navmenu a, .navmenu i { color: var(--sidebar-text) !important; }
+    .navmenu a:hover, .navmenu .active, .navmenu .active i { color: var(--accent-primary) !important; }
+
+    .main, section { background-color: var(--main-bg) !important; color: var(--text-dark) !important; }
+    .main h1, .main h2, .main h3, .main h4, .main h5, .main h6 { color: var(--heading-dark) !important; }
+    
+    .page-title { background-color: var(--main-surface) !important; border-bottom: 1px solid #eaeaea; }
+    .page-title h1, .breadcrumbs a, .breadcrumbs li { color: var(--heading-dark) !important; }
+    .breadcrumbs .current { color: var(--accent-primary) !important; }
+    
+    .card, .portfolio-info, .bg-light { background-color: var(--main-surface) !important; border: 1px solid #eaeaea !important; color: var(--text-dark) !important; }
+    .portfolio-info { border-top: 4px solid var(--accent-primary) !important; }
+    
+    a, .text-primary, .bi-check-circle-fill, .bi-tools, .bi-person-gear, .bi-table, .bi-journal-check { color: var(--accent-primary) !important; transition: 0.3s; }
+    a:hover { color: #8B0000 !important; }
+    .badge { background-color: var(--accent-primary) !important; color: #fff !important; }
+    
+    .table-dark { background-color: var(--heading-dark) !important; }
+    .table-dark th { color: var(--accent-secondary) !important; border-color: #444 !important; }
+    
+    .custom-avatar { aspect-ratio: 1 / 1; object-fit: cover; border: 3px solid var(--accent-primary) !important; box-shadow: 0 4px 15px rgba(178, 34, 34, 0.3); }
+    .img-box { border-radius: 8px; border: 1px solid #eee; padding: 10px; background: #fff; box-shadow: 0 4px 10px rgba(0,0,0,0.05); margin-bottom: 20px; }
+  </style>
 </head>
 
 <body class="portfolio-details-page">
 
-  <header id="header" class="header dark-background d-flex flex-column">
+  <header id="header" class="header d-flex flex-column">
     <i class="header-toggle d-xl-none bi bi-list"></i>
     <div class="profile-img">
-      <img src="index/avatar.jpg" alt="" class="img-fluid rounded-circle">
+      <img src="index/avatar.jpg" alt="" class="img-fluid rounded-circle custom-avatar">
     </div>
     <a href="index.html" class="logo d-flex align-items-center justify-content-center">
-      <h1 class="sitename">Nguyễn Minh Sơn</h1>
+      <h1 class="sitename">Trần Bảo Châu</h1>
     </a>
     <nav id="navmenu" class="navmenu">
       <ul>
@@ -46,7 +87,8 @@
   </header>
 
   <main class="main">
-    <div class="page-title dark-background">
+
+    <div class="page-title">
       <div class="container d-lg-flex justify-content-between align-items-center">
         <h1 class="mb-2 mb-lg-0">Chi tiết Báo cáo</h1>
         <nav class="breadcrumbs">
@@ -60,108 +102,93 @@
     </div>
     
     <section id="portfolio-details" class="portfolio-details section">
-      <div class="container" data-aos="fade-up" data-aos-delay="100">
+      <div class="container">
 
-        <!-- Header Báo cáo -->
         <div class="row gy-4 mb-5">
           <div class="col-lg-8">
             <h2 class="fw-bold mb-4">Giao tiếp và hợp tác trong môi trường số</h2>
-            <div class="card border-0 shadow-sm mb-4">
-              <div class="card-body">
-                <h4 class="card-title fw-bold text-primary mb-3"><i class="bi bi-people-fill me-2"></i>I. Bối cảnh và vai trò cá nhân</h4>
-                <ul class="list-unstyled mb-0">
-                  <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i><strong>Dự án:</strong> Bài tập giữa kì môn công nghệ số và AI.</li>
-                  <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i><strong>Quy mô nhóm:</strong> 4 thành viên.</li>
-                  <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i><strong>Vai trò:</strong> Phân công nhiệm vụ và lồng ghép tiếng cho video.</li>
-                </ul>
-              </div>
+            <div class="card border-0 shadow-sm border-start border-4 border-primary p-4">
+              <p>Trong bối cảnh chuẩn bị cho kỳ thi quan trọng, việc xây dựng thói quen học tập hiệu quả đóng vai trò then chốt giúp học sinh tối ưu hóa thời gian và nâng cao kết quả. Dự án nhóm của chúng tôi được thực hiện trong vòng 1 tuần với chủ đề “Thói quen học tập hiệu quả trước kỳ thi”, nhằm tìm hiểu, tổng hợp và đề xuất các phương pháp học tập khoa học, phù hợp với học sinh trung học.</p>
+              <p class="mb-0">Trong dự án này, tôi đảm nhận vai trò người phụ trách nội dung chính và điều phối nhiệm vụ cá nhân. Tôi chịu trách nhiệm tìm kiếm tài liệu, biên soạn nội dung phần “phương pháp học tập hiệu quả”, đồng thời quản lý tiến độ công việc của bản thân thông qua các công cụ trực tuyến.</p>
             </div>
           </div>
           <div class="col-lg-4">
-            <div class="portfolio-info bg-light rounded-3 p-4 shadow-sm">
+            <div class="portfolio-info p-4 shadow-sm rounded-3">
               <h3 class="border-bottom pb-2 mb-3">Thông tin bài tập</h3>
               <ul class="list-unstyled mb-0">
                 <li class="mb-3"><strong>Bài tập</strong>: Báo cáo 4</li>
                 <li class="mb-3"><strong>Môn học</strong>: Nhập môn CNS&AI</li>
-                <li><strong>Trạng thái</strong>: <span class="badge bg-success">Hoàn thành</span></li>
+                <li><strong>Trạng thái</strong>: <span class="badge">Hoàn thành</span></li>
               </ul>
             </div>
           </div>
         </div>
 
-        <!-- Các công cụ -->
         <div class="row gy-4 mb-5">
-          <div class="col-12"><h3 class="fw-bold mb-4"><i class="bi bi-tools text-primary me-2"></i>II. Các công cụ sử dụng</h3></div>
+          <div class="col-12"><h3 class="fw-bold mb-4"><i class="bi bi-tools text-primary me-2"></i>CÁC CÔNG CỤ HỢP TÁC TRỰC TUYẾN</h3></div>
           
           <div class="col-md-6">
-            <h5 class="fw-bold text-secondary"><i class="bi bi-kanban text-info me-2"></i>1. Quản lý công việc (Trello)</h5>
-            <img src="bc4/image1.png" class="img-fluid rounded shadow-sm border" alt="Trello">
+            <div class="card h-100 border-0 shadow-sm p-3">
+              <h5 class="fw-bold text-info"><i class="bi bi-kanban me-2"></i>1. Công cụ quản lý dự án (Trello)</h5>
+              <div class="img-box"><img src="bc4/image2.png" class="img-fluid" alt="Trello"></div>
+              <p class="small text-muted">Tôi sử dụng Trello để quản lý công việc cá nhân. Tôi tạo các thẻ nhiệm vụ cụ thể như: Tìm kiếm tài liệu, Viết nội dung, Chỉnh sửa hoàn thiện. Các nhiệm vụ được phân chia theo giai đoạn “Cần làm”, “Đang thực hiện”, và “Hoàn thành”. Việc này giúp theo dõi tiến độ trực quan, tránh bỏ sót công việc.</p>
+            </div>
           </div>
+          
           <div class="col-md-6">
-            <h5 class="fw-bold text-secondary"><i class="bi bi-chat-dots text-primary me-2"></i>2. Tương tác thảo luận</h5>
-            <img src="bc4/image2.png" class="img-fluid rounded shadow-sm border" alt="Thảo luận">
+            <div class="card h-100 border-0 shadow-sm p-3">
+              <h5 class="fw-bold text-warning"><i class="bi bi-file-earmark-text me-2"></i>2. Công cụ soạn thảo (Google Docs)</h5>
+              <div class="img-box"><img src="bc4/image1.png" class="img-fluid" alt="Google Docs"></div>
+              <p class="small text-muted">Tôi sử dụng Google Docs để viết và chỉnh sửa nội dung bài báo cáo nhóm. Đây là công cụ cho phép nhiều thành viên cùng làm việc theo thời gian thực. Tôi đã trực tiếp soạn thảo, chỉnh sửa câu từ, bố cục và theo dõi lịch sử chỉnh sửa để kiểm tra tiến độ.</p>
+            </div>
           </div>
+
           <div class="col-md-6">
-            <h5 class="fw-bold text-secondary"><i class="bi bi-cloud-arrow-up text-success me-2"></i>3. Lưu trữ (Google Drive)</h5>
-            <img src="bc4/image3.png" class="img-fluid rounded shadow-sm border" alt="Drive">
+            <div class="card h-100 border-0 shadow-sm p-3">
+              <h5 class="fw-bold text-success"><i class="bi bi-folder2-open me-2"></i>3. Lưu trữ & Chia sẻ (Google Drive)</h5>
+              <div class="img-box"><img src="bc4/image3.png" class="img-fluid" alt="Google Drive"></div>
+              <p class="small text-muted">Google Drive được sử dụng để lưu trữ toàn bộ tài liệu dự án. Tôi đã tạo thư mục riêng cho phần nội dung mình phụ trách, sắp xếp khoa học gồm: Tài liệu tham khảo, Bản nháp, File hoàn chỉnh. Giúp truy cập linh hoạt từ nhiều thiết bị.</p>
+            </div>
           </div>
+
           <div class="col-md-6">
-            <h5 class="fw-bold text-secondary"><i class="bi bi-palette text-warning me-2"></i>4. Thiết kế & Lồng tiếng</h5>
-            <div class="row">
-                <div class="col-12"><img src="bc4/image5.png" class="img-fluid rounded shadow-sm border mb-2" alt="Vbee"></div>
+            <div class="card h-100 border-0 shadow-sm p-3">
+              <h5 class="fw-bold text-danger"><i class="bi bi-chat-dots me-2"></i>4. Công cụ giao tiếp (Messenger)</h5>
+              <p class="small text-muted mt-3">Trong quá trình làm việc nhóm, tôi sử dụng Messenger để trao đổi thông tin. Tôi chủ động thảo luận phân công nhiệm vụ, góp ý chỉnh sửa nội dung và nhắc nhở tiến độ. Việc giao tiếp thường xuyên giúp nhóm phối hợp hiệu quả và giảm thiểu sự chậm trễ.</p>
             </div>
           </div>
         </div>
 
-        <!-- Nhiệm vụ cá nhân -->
         <div class="row gy-4 mb-5">
-          <div class="col-12"><h3 class="fw-bold mb-4"><i class="bi bi-person-workspace text-primary me-2"></i>III. Nhiệm vụ cá nhân & Minh chứng</h3></div>
-          <div class="col-md-12">
-            <div class="card border-0 shadow-sm mb-3">
-              <div class="card-body">
-                <h5 class="card-title fw-bold">1. Phân công nhiệm vụ</h5>
-                <p>Sử dụng Trello để quản lý quy trình To-do/Doing/Done.</p>
-                <img src="bc4/image1.png" class="img-fluid rounded shadow-sm border" alt="Trello chi tiết">
-              </div>
+            <div class="col-lg-6">
+                <h4 class="fw-bold mb-3"><i class="bi bi-journal-check me-2"></i>Nhiệm vụ cá nhân đã thực hiện</h4>
+                <div class="bg-light p-4 rounded border">
+                    <ul class="lh-lg text-muted">
+                        <li><strong>Tìm kiếm & chọn lọc tài liệu:</strong> Tổng hợp các phương pháp (sơ đồ tư duy, Pomodoro, ghi nhớ chủ động).</li>
+                        <li><strong>Soạn thảo nội dung:</strong> Viết phần chính, tập trung vào lập kế hoạch, quản lý thời gian, ôn tập khoa học.</li>
+                        <li><strong>Chỉnh sửa & Hoàn thiện:</strong> Kiểm tra lại nội dung, sửa lỗi, cải thiện cách diễn đạt.</li>
+                        <li><strong>Quản lý tiến độ:</strong> Sử dụng Trello để đảm bảo hoàn thành đúng thời hạn.</li>
+                    </ul>
+                </div>
             </div>
-            <div class="card border-0 shadow-sm mb-3">
-              <div class="card-body">
-                <h5 class="card-title fw-bold">2. Phối hợp liên lạc</h5>
-                <p>Tag tên thành viên trên Messenger/Discord.</p>
-                <img src="bc4/image6.png" class="img-fluid rounded shadow-sm border" alt="Liên lạc">
-              </div>
+            <div class="col-lg-6">
+                <h4 class="fw-bold mb-3"><i class="bi bi-tools me-2"></i>Khó khăn & Giải pháp</h4>
+                <div class="card border-0 shadow-sm p-3">
+                    <ul class="list-unstyled lh-lg">
+                        <li class="mb-3"><strong>Khó khăn sắp xếp thời gian:</strong> → Lập kế hoạch chi tiết theo ngày, chia nhỏ nhiệm vụ.</li>
+                        <li class="mb-3"><strong>Thiếu tương tác trực tiếp:</strong> → Chủ động nhắn tin, theo dõi phản hồi.</li>
+                        <li><strong>Khối lượng thông tin lớn:</strong> → Ưu tiên nguồn tin cậy, ghi chú ý chính.</li>
+                    </ul>
+                </div>
             </div>
-            <div class="card border-0 shadow-sm">
-              <div class="card-body">
-                <h5 class="card-title fw-bold">3. Lồng tiếng AI</h5>
-                <p>Sử dụng Vbee xử lý giọng đọc.</p>
-                <img src="bc4/image5.png" class="img-fluid rounded shadow-sm border" alt="Vbee chi tiết">
-              </div>
-            </div>
-          </div>
         </div>
 
-        <!-- Hiệu quả & Khó khăn -->
-        <div class="row gy-4">
-          <div class="col-12"><h3 class="fw-bold mb-4"><i class="bi bi-bar-chart-steps text-primary me-2"></i>IV. Hiệu quả và khó khăn</h3></div>
-          <div class="col-md-6">
-            <div class="bg-light p-4 rounded shadow-sm h-100 border-start border-4 border-success">
-              <h5 class="fw-bold text-success mb-3">Hiệu quả</h5>
-              <ul class="text-muted">
-                <li>Rút ngắn thời gian nhờ AI.</li>
-                <li>Tìm kiếm thông tin an toàn, hiệu quả.</li>
-                <li>Đồng nhất ý kiến nhóm online.</li>
-                <li>Dự án hoàn thiện đẹp mắt.</li>
-              </ul>
-            </div>
-          </div>
-          <div class="col-md-6">
-            <div class="bg-light p-4 rounded shadow-sm h-100 border-start border-4 border-danger">
-              <h5 class="fw-bold text-danger mb-3">Khó khăn</h5>
-              <ul class="text-muted">
-                <li>Làm việc online dẫn đến trễ deadline do lệch thời gian biểu.</li>
-                <li>Dựa dẫm AI mà không kiểm tra kỹ dẫn đến sai sót, tốn thời gian sửa lại.</li>
-              </ul>
+        <div class="row">
+          <div class="col-12">
+            <div class="card border-0 shadow-sm p-4 bg-light">
+              <h4 class="fw-bold mb-3"><i class="bi bi-star-fill me-2"></i>Đánh giá & Kết luận</h4>
+              <p>Việc sử dụng các công cụ (Trello, Google Docs, Drive, Messenger) giúp làm việc có tổ chức và nâng cao hiệu suất đáng kể.</p>
+              <p class="mb-0">Thông qua dự án, tôi không chỉ hiểu rõ hơn về phương pháp học tập khoa học mà còn rèn luyện kỹ năng làm việc nhóm trực tuyến. Tôi nhận thấy sự kết hợp giữa công nghệ và phương pháp hợp lý là chìa khóa để nâng cao hiệu quả học tập, đồng thời cải thiện khả năng quản lý thời gian và sự chủ động trong công việc.</p>
             </div>
           </div>
         </div>
@@ -171,10 +198,7 @@
   </main>
 
   <footer id="footer" class="footer position-relative light-background"></footer>
-
-  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
-  <div id="preloader"></div>
-
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center" style="background-color: var(--accent-primary);"><i class="bi bi-arrow-up-short" style="color: #fff;"></i></a>
   <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
   <script src="assets/vendor/aos/aos.js"></script>
   <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>

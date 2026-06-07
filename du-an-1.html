@@ -4,7 +4,7 @@
 <head>
   <meta charset="utf-8">
   <meta content="width=device-width, initial-scale=1.0" name="viewport">
-  <title>Báo cáo 1 - Portfolio</title>
+  <title>Báo cáo 1 - Portfolio - Trần Bảo Châu</title>
   <meta content="" name="description">
   <meta content="" name="keywords">
 
@@ -22,19 +22,130 @@
   <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
 
   <link href="assets/css/main.css" rel="stylesheet">
+
+  <style>
+    :root {
+      /* SIDEBAR (Tay trái - Giữ nguyên Dark) */
+      --sidebar-bg: #121212;
+      --sidebar-text: #a0a0a0;
+      
+      /* MAIN CONTENT (Bên trong - Trắng/Sáng) */
+      --main-bg: #ffffff;
+      --main-surface: #f8f9fa; /* Màu nền xám nhạt cho Card */
+      --text-dark: #333333;
+      --heading-dark: #222222;
+      
+      /* ACCENT COLORS */
+      --accent-primary: #B22222; /* Đỏ gạch */
+      --accent-secondary: #E1AD01; /* Vàng mù tạt (Dùng cho sidebar) */
+    }
+
+    body {
+      background-color: var(--main-bg) !important;
+      color: var(--text-dark) !important;
+    }
+
+    /* 1. SIDEBAR (Giữ màu tối) */
+    .header {
+      background-color: var(--sidebar-bg) !important;
+      border-right: 1px solid #2a2a2a;
+    }
+    .header .sitename {
+      color: #ffffff !important;
+    }
+    .navmenu a, .navmenu i {
+      color: var(--sidebar-text) !important;
+    }
+    .navmenu a:hover, .navmenu .active, .navmenu .active i {
+      color: var(--accent-primary) !important;
+    }
+
+    /* 2. MAIN CONTENT (Đổi màu sáng) */
+    .main, section {
+      background-color: var(--main-bg) !important;
+      color: var(--text-dark) !important;
+    }
+    .main h1, .main h2, .main h3, .main h4, .main h5, .main h6 {
+      color: var(--heading-dark) !important;
+    }
+    
+    .page-title {
+      background-color: var(--main-surface) !important;
+      border-bottom: 1px solid #eaeaea;
+    }
+    .page-title h1, .breadcrumbs a, .breadcrumbs li {
+      color: var(--heading-dark) !important;
+    }
+    .breadcrumbs .current {
+      color: var(--accent-primary) !important;
+    }
+    
+    /* 3. CARDS & SURFACES (Box thông tin màu sáng) */
+    .card, .portfolio-info, .bg-light {
+      background-color: var(--main-surface) !important;
+      border: 1px solid #eaeaea !important;
+      color: var(--text-dark) !important;
+    }
+    .portfolio-info {
+      border-top: 4px solid var(--accent-primary) !important;
+    }
+    .portfolio-info h3, .portfolio-info h4 {
+      color: var(--accent-primary) !important;
+      border-bottom: 1px solid #eaeaea !important;
+    }
+    .portfolio-info p, .portfolio-info strong, .portfolio-info li {
+      color: var(--text-dark) !important;
+    }
+    .text-muted {
+      color: #6c757d !important;
+    }
+
+    /* 4. HIGHLIGHTS & LINKS */
+    a, .text-primary, .bi-check-circle-fill, .bi-folder2-open, .bi-input-cursor-text, .bi-pc-display-horizontal {
+      color: var(--accent-primary) !important;
+      transition: 0.3s;
+    }
+    a:hover {
+      color: #8B0000 !important; /* Đỏ sậm hơn khi hover */
+    }
+    .badge {
+      background-color: var(--accent-primary) !important;
+      color: #fff !important;
+    }
+    
+    /* 5. CODE & BORDERS */
+    code {
+      background-color: #e9ecef;
+      color: var(--accent-primary);
+      padding: 3px 6px;
+      border-radius: 4px;
+      font-weight: 600;
+    }
+    .border-primary {
+      border-color: var(--accent-primary) !important;
+    }
+
+    /* 6. AVATAR TRÒN */
+    .custom-avatar {
+      aspect-ratio: 1 / 1;
+      object-fit: cover;
+      border: 3px solid var(--accent-primary) !important;
+      box-shadow: 0 4px 15px rgba(178, 34, 34, 0.3);
+    }
+  </style>
 </head>
 
 <body class="portfolio-details-page">
 
-  <header id="header" class="header dark-background d-flex flex-column">
+  <header id="header" class="header d-flex flex-column">
     <i class="header-toggle d-xl-none bi bi-list"></i>
 
     <div class="profile-img">
-      <img src="index/avatar.jpg" alt="" class="img-fluid rounded-circle">
+      <img src="index/avatar.jpg" alt="" class="img-fluid rounded-circle custom-avatar">
     </div>
 
     <a href="index.html" class="logo d-flex align-items-center justify-content-center">
-      <h1 class="sitename">Nguyễn Minh Sơn</h1>
+      <h1 class="sitename">Trần Bảo Châu</h1>
     </a>
 
     <nav id="navmenu" class="navmenu">
@@ -50,7 +161,7 @@
 
   <main class="main">
 
-    <div class="page-title dark-background">
+    <div class="page-title">
       <div class="container d-lg-flex justify-content-between align-items-center">
         <h1 class="mb-2 mb-lg-0">Chi tiết Báo cáo</h1>
         <nav class="breadcrumbs">
@@ -71,14 +182,13 @@
             <div class="portfolio-description mt-0">
               <h2 class="fw-bold mb-4">Máy tính và các thiết bị ngoại vi</h2>
               
-              <div class="card border-0 shadow-sm mb-4">
-                <div class="card-body">
-                  <h4 class="card-title fw-bold text-primary mb-3"><i class="bi bi-folder2-open me-2"></i>I. Hướng dẫn tạo cấu trúc thư mục tối ưu</h4>
-                  <p class="text-muted">Việc xây dựng một hệ thống thư mục khoa học không chỉ giúp tiết kiệm thời gian tìm kiếm mà còn đảm bảo an toàn cho dữ liệu. Dưới đây là các nguyên tắc cốt lõi:</p>
-                  <ul class="list-unstyled mb-0">
-                    <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i><strong>Nguyên tắc phân cấp (Hierarchy):</strong> Không nên để tất cả file ngoài màn hình Desktop. Hãy chia theo cấp độ: Ổ đĩa lưu trữ (D:, E:) &rarr; Năm học/Công việc &rarr; Học kỳ/Dự án &rarr; Tên môn học.</li>
-                    <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i><strong>Phân loại dữ liệu:</strong> Tạo các thư mục con rõ ràng như: <code>TaiLieu_ThamKhao</code>, <code>BaiTap_ThucHanh</code>, <code>Ban_Nhap</code>, <code>Ban_ChinhThuc</code>.</li>
-                    <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i><strong>Giới hạn chiều sâu:</strong> Chỉ nên tạo cấu trúc thư mục sâu tối đa 3-4 lớp để tránh đường dẫn (path) quá dài, gây lỗi khi copy hoặc backup dữ liệu.</li>
+              <div class="card border-0 shadow-sm mb-4 border-start border-4 border-primary">
+                <div class="card-body p-4">
+                  <h4 class="card-title fw-bold mb-3"><i class="bi bi-folder2-open me-2"></i>I. Hướng dẫn tạo cấu trúc thư mục tối ưu</h4>
+                  <ul class="list-unstyled mb-0 lh-lg">
+                    <li class="mb-3"><i class="bi bi-check-circle-fill me-2"></i><strong style="color: var(--accent-primary);">Xây dựng phân cấp logic:</strong> Thay vì lưu tất cả mọi thứ ở màn hình chính, hãy bắt đầu từ ổ đĩa (D: hoặc E:), sau đó phân loại theo năm học hoặc dự án, rồi mới đi sâu vào học kỳ và môn học cụ thể.</li>
+                    <li class="mb-3"><i class="bi bi-check-circle-fill me-2"></i><strong style="color: var(--accent-primary);">Phân nhóm dữ liệu thông minh:</strong> Hãy tạo sẵn các thư mục con mang tính chức năng như: Tài liệu tham khảo, Bài tập thực hành, Bản nháp và Bản chính thức để mọi thứ luôn sẵn sàng khi cần.</li>
+                    <li class="mb-2"><i class="bi bi-check-circle-fill me-2"></i><strong style="color: var(--accent-primary);">Giữ cấu trúc gọn nhẹ:</strong> Chỉ nên chia thư mục tối đa từ 3 đến 4 cấp độ. Việc làm này giúp đường dẫn (path) không bị quá dài, từ đó tránh được lỗi hệ thống khi cần copy hoặc sao lưu dữ liệu.</li>
                   </ul>
                 </div>
               </div>
@@ -86,12 +196,12 @@
           </div>
 
           <div class="col-lg-4">
-            <div class="portfolio-info bg-light rounded-3 p-4 shadow-sm">
+            <div class="portfolio-info rounded-3 p-4 shadow-sm">
               <h3 class="border-bottom pb-2 mb-3">Thông tin bài tập</h3>
               <ul class="list-unstyled mb-0">
                 <li class="mb-3"><strong>Bài tập</strong>: Báo cáo 1</li>
                 <li class="mb-3"><strong>Môn học</strong>: Nhập môn CNS&AI</li>
-                <li><strong>Trạng thái</strong>: <span class="badge bg-success">Hoàn thành</span></li>
+                <li><strong>Trạng thái</strong>: <span class="badge">Hoàn thành</span></li>
               </ul>
             </div>
           </div>
@@ -99,24 +209,22 @@
 
         <div class="row gy-4 mb-5">
           <div class="col-12">
-            <h3 class="fw-bold mb-4"><i class="bi bi-input-cursor-text text-primary me-2"></i>II. Quy tắc đặt tên tệp (File Naming Conventions)</h3>
+            <h3 class="fw-bold mb-4"><i class="bi bi-input-cursor-text me-2"></i>II. Quy tắc đặt tên file "chuyên nghiệp"</h3>
           </div>
           
           <div class="col-12">
-            <div class="card border-0 shadow-sm border-start border-4 border-info">
+            <div class="card border-0 shadow-sm border-start border-4 border-primary">
               <div class="card-body p-4">
-                <p>Một cái tên tệp chuẩn mực giúp bạn ngay lập tức nhận diện được nội dung bên trong mà không cần phải mở file ra. Hãy tuân thủ quy tắc sau:</p>
+                <p>Một cái tên file chuẩn không chỉ giúp nhận diện nội dung ngay lập tức mà còn thể hiện sự chuyên nghiệp của người làm việc. Hãy áp dụng công thức sau để mọi thứ luôn ngăn nắp:</p>
                 
-                <h5 class="fw-bold text-dark mt-4">Công thức chuẩn:</h5>
-                <div class="bg-light p-3 rounded text-center my-3 border border-info">
-                  <code class="fs-5 text-dark">[Ngày tháng]_[Tên dự án/Môn học]_[Nội dung cụ thể]_[Phiên bản]</code>
+                <div class="p-3 rounded text-center my-4" style="background-color: var(--main-bg); border: 1px dashed var(--accent-primary);">
+                  <code class="fs-5" style="background: none; color: var(--accent-primary);">[Ngày tháng]_[Tên dự án/Môn học]_[Nội dung cụ thể]_[Phiên bản]</code>
                 </div>
                 
-                <h5 class="fw-bold text-dark mt-4">Các lưu ý quan trọng:</h5>
-                <ul>
-                  <li class="mb-2"><strong>Viết liền không dấu hoặc dùng gạch dưới (_):</strong> Hệ thống máy tính (đặc biệt là khi tải lên web) rất dễ bị lỗi nếu tên file có dấu tiếng Việt hoặc khoảng trắng. Thay vì <code>Báo cáo bài tập 1.docx</code>, hãy dùng <code>BaoCao_BaiTap1.docx</code>.</li>
-                  <li class="mb-2"><strong>Định dạng ngày tháng quốc tế (YYYYMMDD):</strong> Cách này giúp máy tính tự động sắp xếp file theo đúng trình tự thời gian. Ví dụ: <code>20260308_BaoCaoCNS.pdf</code>.</li>
-                  <li><strong>Quản lý phiên bản (Version Control):</strong> Đừng bao giờ đặt tên file là "Ban_Cuoi_Cung" hay "Chac_Chan_Nop". Hãy dùng hậu tố: <code>_v1</code>, <code>_v2</code>, hoặc <code>_Final</code>.</li>
+                <ul class="lh-lg">
+                  <li class="mb-3"><strong style="color: var(--accent-primary);">Nói không với khoảng trắng và dấu tiếng Việt:</strong> Để tránh lỗi khi tải lên web hoặc hệ thống, hãy viết liền hoặc dùng dấu gạch dưới thay vì để trống. Ví dụ: Dùng <code>BaoCao_BaiTap1.docx</code> thay cho "Báo cáo bài tập 1.docx".</li>
+                  <li class="mb-3"><strong style="color: var(--accent-primary);">Sử dụng định dạng ngày tháng YYYYMMDD:</strong> Cách này cực kỳ lợi hại vì nó giúp máy tính tự động sắp xếp các file của bạn theo đúng trình tự thời gian.</li>
+                  <li><strong style="color: var(--accent-primary);">Quản lý phiên bản văn minh:</strong> Hãy từ bỏ những cái tên như "Bản_cuối_cùng_thật_sự". Thay vào đó, hãy dùng các hậu tố như <code>_v1</code>, <code>_v2</code>, hoặc <code>_Final</code> để theo dõi tiến độ công việc một cách khoa học.</li>
                 </ul>
               </div>
             </div>
@@ -125,17 +233,18 @@
 
         <div class="row gy-4 mb-5">
           <div class="col-12">
-            <h3 class="fw-bold mb-4"><i class="bi bi-pc-display-horizontal text-primary me-2"></i>III. Các bước thao tác thực hành</h3>
-            <p class="text-muted mb-4">Dưới đây là chuỗi các thao tác thực hành quản lý thư mục và tệp tin cơ bản trên hệ điều hành Windows.</p>
+            <h3 class="fw-bold mb-4"><i class="bi bi-pc-display-horizontal me-2"></i>III. Các bước thao tác thực hành</h3>
+            <p class="text-muted mb-4">Quy trình 10 bước thực hành quản lý thư mục và xử lý tệp tin trực tiếp trên hệ điều hành Windows.</p>
           </div>
 
           <div class="col-md-12">
             <div class="row g-4">
+              
               <div class="col-md-4">
                 <div class="card h-100 border-0 shadow-sm">
                   <div class="card-body text-center p-3">
-                    <img src="bc1/image1.png" class="img-fluid rounded border mb-3" alt="Thao tác 1">
-                    <p class="text-muted small mb-0 fw-bold">Bước 1: Mở File Explorer từ thanh Taskbar.</p>
+                    <img src="bc1/a930f743-8f06-41e0-99d6-e7b0b559d69f.jpg" class="img-fluid rounded border mb-3" alt="Thao tác 1">
+                    <p class="small mb-0 fw-bold">Bước 1: Khởi tạo một tệp tin văn bản (Text Document) mới và đặt tên là <code>GhiChu.txt</code> trong không gian làm việc.</p>
                   </div>
                 </div>
               </div>
@@ -143,8 +252,8 @@
               <div class="col-md-4">
                 <div class="card h-100 border-0 shadow-sm">
                   <div class="card-body text-center p-3">
-                    <img src="bc1/image2.png" class="img-fluid rounded border mb-3" alt="Thao tác 2">
-                    <p class="text-muted small mb-0 fw-bold">Bước 2: Chọn ổ đĩa (D:) để bắt đầu lưu trữ an toàn.</p>
+                    <img src="bc1/2fbf578e-2cfd-494c-9e12-ceef7f62b91f.jpg" class="img-fluid rounded border mb-3" alt="Thao tác 2">
+                    <p class="small mb-0 fw-bold">Bước 2: Thực hiện thao tác đổi tên (Rename) tệp tin từ <code>GhiChu.txt</code> thành <code>GhiChuQuanTrong.txt</code>.</p>
                   </div>
                 </div>
               </div>
@@ -152,8 +261,8 @@
               <div class="col-md-4">
                 <div class="card h-100 border-0 shadow-sm">
                   <div class="card-body text-center p-3">
-                    <img src="bc1/image3.png" class="img-fluid rounded border mb-3" alt="Thao tác 3">
-                    <p class="text-muted small mb-0 fw-bold">Bước 3: Click chuột phải, chọn New > Folder.</p>
+                    <img src="bc1/6dddbf41-d9e0-4d1f-b5e3-a1e08a01b19d.jpg" class="img-fluid rounded border mb-3" alt="Thao tác 3">
+                    <p class="small mb-0 fw-bold">Bước 3: Tạo mới một thư mục (New Folder) song song với tệp tin và đặt tên thư mục là <code>TaiLieu</code>.</p>
                   </div>
                 </div>
               </div>
@@ -161,8 +270,8 @@
               <div class="col-md-4">
                 <div class="card h-100 border-0 shadow-sm">
                   <div class="card-body text-center p-3">
-                    <img src="bc1/image4.png" class="img-fluid rounded border mb-3" alt="Thao tác 4">
-                    <p class="text-muted small mb-0 fw-bold">Bước 4: Đặt tên thư mục gốc mang tính hệ thống.</p>
+                    <img src="bc1/76179cc1-1077-48f4-98fc-c4d3db5eea6f.jpg" class="img-fluid rounded border mb-3" alt="Thao tác 4">
+                    <p class="small mb-0 fw-bold">Bước 4: Di chuyển tệp tin <code>GhiChuQuanTrong.txt</code> vào bên trong thư mục <code>TaiLieu</code> vừa tạo.</p>
                   </div>
                 </div>
               </div>
@@ -170,8 +279,8 @@
               <div class="col-md-4">
                 <div class="card h-100 border-0 shadow-sm">
                   <div class="card-body text-center p-3">
-                    <img src="bc1/image5.png" class="img-fluid rounded border mb-3" alt="Thao tác 5">
-                    <p class="text-muted small mb-0 fw-bold">Bước 5: Tạo một file Text Document mới.</p>
+                    <img src="bc1/7ccdf5a4-b51a-4161-aa6a-2c7f67cfffba.jpg" class="img-fluid rounded border mb-3" alt="Thao tác 5">
+                    <p class="small mb-0 fw-bold">Bước 5: Tiếp tục tạo một thư mục con bên trong và đặt tên là <code>DiChuyen.txt</code>.</p>
                   </div>
                 </div>
               </div>
@@ -179,8 +288,8 @@
               <div class="col-md-4">
                 <div class="card h-100 border-0 shadow-sm">
                   <div class="card-body text-center p-3">
-                    <img src="bc1/image6.png" class="img-fluid rounded border mb-3" alt="Thao tác 6">
-                    <p class="text-muted small mb-0 fw-bold">Bước 6: Nhấn F2 (hoặc chọn Rename) để chuẩn bị đổi tên file.</p>
+                    <img src="bc1/8358e2cc-d0b6-42e3-a6c9-a03de020ea48.jpg" class="img-fluid rounded border mb-3" alt="Thao tác 6">
+                    <p class="small mb-0 fw-bold">Bước 6: Nhấn chọn vào thư mục <code>DiChuyen.txt</code> để bôi sáng, chuẩn bị cho thao tác quản lý tiếp theo.</p>
                   </div>
                 </div>
               </div>
@@ -188,8 +297,8 @@
               <div class="col-md-4">
                 <div class="card h-100 border-0 shadow-sm">
                   <div class="card-body text-center p-3">
-                    <img src="bc1/image7.png" class="img-fluid rounded border mb-3" alt="Thao tác 7">
-                    <p class="text-muted small mb-0 fw-bold">Bước 7: Tạo thêm thư mục con (ví dụ: TaiLieu) để phân loại.</p>
+                    <img src="bc1/ea0a6539-b9c1-43c3-96b5-18ced64d3539.jpg" class="img-fluid rounded border mb-3" alt="Thao tác 7">
+                    <p class="small mb-0 fw-bold">Bước 7: Click chuột phải vào thư mục <code>DiChuyen.txt</code>, chọn biểu tượng Thùng rác để thực hiện lệnh Xóa (Delete).</p>
                   </div>
                 </div>
               </div>
@@ -197,8 +306,8 @@
               <div class="col-md-4">
                 <div class="card h-100 border-0 shadow-sm">
                   <div class="card-body text-center p-3">
-                    <img src="bc1/image8.png" class="img-fluid rounded border mb-3" alt="Thao tác 8">
-                    <p class="text-muted small mb-0 fw-bold">Bước 8: Di chuyển file vào đúng thư mục phân loại.</p>
+                    <img src="bc1/7a99e891-ebbd-4aa4-8a4c-016144a5d505.jpg" class="img-fluid rounded border mb-3" alt="Thao tác 8">
+                    <p class="small mb-0 fw-bold">Bước 8: Xác nhận yêu cầu "Permanently delete" (Xóa vĩnh viễn) khi hộp thoại cảnh báo của hệ thống hiện lên.</p>
                   </div>
                 </div>
               </div>
@@ -206,8 +315,8 @@
               <div class="col-md-4">
                 <div class="card h-100 border-0 shadow-sm">
                   <div class="card-body text-center p-3">
-                    <img src="bc1/image9.png" class="img-fluid rounded border mb-3" alt="Thao tác 9">
-                    <p class="text-muted small mb-0 fw-bold">Bước 9: Quản lý các file con bên trong thư mục TaiLieu.</p>
+                    <img src="bc1/dde18156-7830-477e-8b04-6559e678a29d.jpg" class="img-fluid rounded border mb-3" alt="Thao tác 9">
+                    <p class="small mb-0 fw-bold">Bước 9: Mở Thùng rác (Recycle Bin), click chuột phải vào file đã xóa và chọn <code>Restore</code> để khôi phục lại vị trí cũ.</p>
                   </div>
                 </div>
               </div>
@@ -215,26 +324,8 @@
               <div class="col-md-4">
                 <div class="card h-100 border-0 shadow-sm">
                   <div class="card-body text-center p-3">
-                    <img src="bc1/image10.png" class="img-fluid rounded border mb-3" alt="Thao tác 10">
-                    <p class="text-muted small mb-0 fw-bold">Bước 10: Thực hiện lệnh xóa (Delete) file không cần thiết.</p>
-                  </div>
-                </div>
-              </div>
-
-              <div class="col-md-4">
-                <div class="card h-100 border-0 shadow-sm">
-                  <div class="card-body text-center p-3">
-                    <img src="bc1/image11.png" class="img-fluid rounded border mb-3" alt="Thao tác 11">
-                    <p class="text-muted small mb-0 fw-bold">Bước 11: Xác nhận xóa file để chuyển vào Recycle Bin.</p>
-                  </div>
-                </div>
-              </div>
-
-              <div class="col-md-4">
-                <div class="card h-100 border-0 shadow-sm">
-                  <div class="card-body text-center p-3">
-                    <img src="bc1/image12.png" class="img-fluid rounded border mb-3" alt="Thao tác 12">
-                    <p class="text-muted small mb-0 fw-bold">Bước 12: Phục hồi (Restore) file từ Recycle Bin nếu lỡ xóa nhầm.</p>
+                    <img src="bc1/2a0e1744-6422-4b00-91bf-f650671796db.jpg" class="img-fluid rounded border mb-3" alt="Thao tác 10">
+                    <p class="small mb-0 fw-bold">Bước 10: Quay trở lại không gian lưu trữ gốc để kiểm tra và xác nhận cấu trúc thư mục đã hoàn chỉnh.</p>
                   </div>
                 </div>
               </div>
@@ -248,10 +339,10 @@
 
   </main>
 
-  <footer id="footer" class="footer position-relative light-background">
+  <footer id="footer" class="footer position-relative" style="background-color: var(--main-surface) !important; border-top: 1px solid #eaeaea;">
   </footer>
 
-  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center" style="background-color: var(--accent-primary);"><i class="bi bi-arrow-up-short" style="color: #fff;"></i></a>
 
   <div id="preloader"></div>
 

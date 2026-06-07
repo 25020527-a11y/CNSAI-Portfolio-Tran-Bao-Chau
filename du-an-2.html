@@ -4,7 +4,7 @@
 <head>
   <meta charset="utf-8">
   <meta content="width=device-width, initial-scale=1.0" name="viewport">
-  <title>Báo cáo 2 - Portfolio</title>
+  <title>Báo cáo 2 - Portfolio - Trần Bảo Châu</title>
   <meta content="" name="description">
   <meta content="" name="keywords">
 
@@ -22,19 +22,133 @@
   <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
 
   <link href="assets/css/main.css" rel="stylesheet">
+
+  <style>
+    :root {
+      /* SIDEBAR (Tay trái - Giữ nguyên Dark) */
+      --sidebar-bg: #121212;
+      --sidebar-text: #a0a0a0;
+      
+      /* MAIN CONTENT (Bên trong - Trắng/Sáng) */
+      --main-bg: #ffffff;
+      --main-surface: #f8f9fa; 
+      --text-dark: #333333;
+      --heading-dark: #222222;
+      
+      /* ACCENT COLORS */
+      --accent-primary: #B22222; /* Đỏ gạch */
+      --accent-secondary: #E1AD01; /* Vàng mù tạt */
+    }
+
+    body {
+      background-color: var(--main-bg) !important;
+      color: var(--text-dark) !important;
+    }
+
+    /* 1. SIDEBAR */
+    .header {
+      background-color: var(--sidebar-bg) !important;
+      border-right: 1px solid #2a2a2a;
+    }
+    .header .sitename {
+      color: #ffffff !important;
+    }
+    .navmenu a, .navmenu i {
+      color: var(--sidebar-text) !important;
+    }
+    .navmenu a:hover, .navmenu .active, .navmenu .active i {
+      color: var(--accent-primary) !important;
+    }
+
+    /* 2. MAIN CONTENT */
+    .main, section {
+      background-color: var(--main-bg) !important;
+      color: var(--text-dark) !important;
+    }
+    .main h1, .main h2, .main h3, .main h4, .main h5, .main h6 {
+      color: var(--heading-dark) !important;
+    }
+    
+    .page-title {
+      background-color: var(--main-surface) !important;
+      border-bottom: 1px solid #eaeaea;
+    }
+    .page-title h1, .breadcrumbs a, .breadcrumbs li {
+      color: var(--heading-dark) !important;
+    }
+    .breadcrumbs .current {
+      color: var(--accent-primary) !important;
+    }
+    
+    /* 3. CARDS & SURFACES */
+    .card, .portfolio-info, .bg-light {
+      background-color: var(--main-surface) !important;
+      border: 1px solid #eaeaea !important;
+      color: var(--text-dark) !important;
+    }
+    .portfolio-info {
+      border-top: 4px solid var(--accent-primary) !important;
+    }
+    .portfolio-info h3, .portfolio-info h4 {
+      color: var(--accent-primary) !important;
+      border-bottom: 1px solid #eaeaea !important;
+    }
+    .portfolio-info p, .portfolio-info strong, .portfolio-info li {
+      color: var(--text-dark) !important;
+    }
+    .text-muted {
+      color: #6c757d !important;
+    }
+
+    /* 4. HIGHLIGHTS & LINKS */
+    a, .text-primary, .bi-check-circle-fill, .bi-arrow-right-circle-fill, .bi-shop, .bi-graph-up-arrow, .bi-shield-exclamation, .bi-journal-text {
+      color: var(--accent-primary) !important;
+      transition: 0.3s;
+    }
+    a:hover {
+      color: #8B0000 !important;
+    }
+    .badge {
+      background-color: var(--accent-primary) !important;
+      color: #fff !important;
+    }
+    
+    /* 5. TABLES */
+    .table-dark {
+      background-color: var(--heading-dark) !important;
+    }
+    .table-dark th {
+      color: var(--accent-secondary) !important;
+      border-color: #444 !important;
+    }
+    .table-hover tbody tr:hover {
+      background-color: #f1f1f1 !important;
+    }
+
+    /* 6. BORDERS & AVATAR */
+    .border-primary {
+      border-color: var(--accent-primary) !important;
+    }
+    .custom-avatar {
+      aspect-ratio: 1 / 1;
+      object-fit: cover;
+      border: 3px solid var(--accent-primary) !important;
+      box-shadow: 0 4px 15px rgba(178, 34, 34, 0.3);
+    }
+  </style>
 </head>
 
 <body class="portfolio-details-page">
 
-  <header id="header" class="header dark-background d-flex flex-column">
+  <header id="header" class="header d-flex flex-column">
     <i class="header-toggle d-xl-none bi bi-list"></i>
 
     <div class="profile-img">
-      <img src="index/avatar.jpg" alt="" class="img-fluid rounded-circle">
+      <img src="index/avatar.jpg" alt="" class="img-fluid rounded-circle custom-avatar">
     </div>
 
     <a href="index.html" class="logo d-flex align-items-center justify-content-center">
-      <h1 class="sitename">Nguyễn Minh Sơn</h1>
+      <h1 class="sitename">Trần Bảo Châu</h1>
     </a>
 
     <nav id="navmenu" class="navmenu">
@@ -46,12 +160,11 @@
         <li><a href="index.html#summary"><i class="bi bi-journal-check navicon"></i> Tổng kết</a></li>
       </ul>
     </nav>
-
   </header>
 
   <main class="main">
 
-    <div class="page-title dark-background">
+    <div class="page-title">
       <div class="container d-lg-flex justify-content-between align-items-center">
         <h1 class="mb-2 mb-lg-0">Chi tiết Báo cáo</h1>
         <nav class="breadcrumbs">
@@ -62,38 +175,37 @@
           </ol>
         </nav>
       </div>
-    </div><section id="portfolio-details" class="portfolio-details section">
-
+    </div>
+    
+    <section id="portfolio-details" class="portfolio-details section">
       <div class="container" data-aos="fade-up" data-aos-delay="100">
 
         <div class="row gy-4 mb-5">
           <div class="col-lg-8">
-            <div class="portfolio-description mt-0">
-              <h2 class="fw-bold mb-4">Khai thác dữ liệu và thông tin</h2>
-              
-              <div class="card border-0 shadow-sm mb-4">
-                <div class="card-body">
-                  <h4 class="card-title fw-bold text-primary mb-3"><i class="bi bi-search me-2"></i>I. Kế hoạch tìm kiếm</h4>
-                  <ul class="list-unstyled mb-0">
-                    <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i><strong>Chủ đề cốt lõi:</strong> Kĩ thuật năng lượng.</li>
-                    <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i><strong>Phạm vi nghiên cứu:</strong> Tụ điện, Siêu tụ điện, Khả năng lưu trữ năng lượng.</li>
-                    <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i><strong>Cơ sở dữ liệu học thuật:</strong> Chủ yếu sử dụng Google Scholar.</li>
-                    <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i><strong>Tạp chí chuyên ngành:</strong> Elsevier, MDPI.</li>
-                    <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i><strong>Sách chuyên khảo:</strong> Nhà xuất bản IET và IntechOpen.</li>
-                    <li><i class="bi bi-check-circle-fill text-success me-2"></i><strong>Nguồn thông tin khác:</strong> Các nguồn mở trên Internet.</li>
-                  </ul>
+            <h2 class="fw-bold mb-4">Kinh doanh số trong xã hội hiện nay</h2>
+            
+            <div class="card border-0 shadow-sm mb-4 border-start border-4 border-primary">
+              <div class="card-body p-4">
+                <h4 class="card-title fw-bold mb-3"><i class="bi bi-shop me-2"></i>1. Khái niệm & Bối cảnh</h4>
+                <p class="lh-lg">
+                  Trong bối cảnh công nghệ phát triển mạnh mẽ, đặc biệt là internet và các nền tảng số, kinh doanh số đang trở thành xu hướng chủ đạo trong nền kinh tế hiện đại. Các doanh nghiệp ngày càng chuyển dịch từ mô hình truyền thống sang môi trường trực tuyến nhằm tối ưu hóa chi phí và tiếp cận khách hàng hiệu quả hơn.
+                </p>
+                <div class="bg-white p-3 rounded border">
+                  <strong>Kinh doanh số (Digital Business)</strong> là hoạt động kinh doanh sử dụng công nghệ số và internet để tạo ra giá trị, cung cấp sản phẩm/dịch vụ và kết nối với khách hàng. <br><br>
+                  <span class="fw-bold" style="color: var(--accent-primary);">Ví dụ tiêu biểu:</span> Bán hàng online, Marketing trên mạng xã hội, Thanh toán điện tử.
                 </div>
               </div>
             </div>
           </div>
 
           <div class="col-lg-4">
-            <div class="portfolio-info bg-light rounded-3 p-4 shadow-sm">
+            <div class="portfolio-info rounded-3 p-4 shadow-sm">
               <h3 class="border-bottom pb-2 mb-3">Thông tin bài tập</h3>
               <ul class="list-unstyled mb-0">
                 <li class="mb-3"><strong>Bài tập</strong>: Báo cáo 2</li>
                 <li class="mb-3"><strong>Môn học</strong>: Nhập môn CNS&AI</li>
-                <li><strong>Trạng thái</strong>: <span class="badge bg-success">Hoàn thành</span></li>
+                <li class="mb-3"><strong>Trọng tâm</strong>: Khai thác dữ liệu</li>
+                <li><strong>Trạng thái</strong>: <span class="badge">Hoàn thành</span></li>
               </ul>
             </div>
           </div>
@@ -101,41 +213,60 @@
 
         <div class="row gy-4 mb-5">
           <div class="col-12">
-            <h3 class="fw-bold mb-4"><i class="bi bi-shield-check text-primary me-2"></i>II. Đánh giá sự tin cậy của các loại nguồn thông tin</h3>
+            <div class="card border-0 shadow-sm bg-light">
+              <div class="card-body p-4">
+                <h4 class="fw-bold mb-3"><i class="bi bi-globe me-2"></i>2. Thực trạng kinh doanh số hiện nay</h4>
+                <div class="row align-items-center">
+                  <div class="col-md-7">
+                    <p>Hiện nay, kinh doanh số phát triển với tốc độ vũ bão nhờ vào 3 bệ phóng chính:</p>
+                    <ul class="list-unstyled lh-lg">
+                      <li><i class="bi bi-arrow-right-circle-fill me-2"></i>Số lượng người dùng internet tăng vọt.</li>
+                      <li><i class="bi bi-arrow-right-circle-fill me-2"></i>Sự phổ cập tuyệt đối của Smartphone.</li>
+                      <li><i class="bi bi-arrow-right-circle-fill me-2"></i>Hệ sinh thái thanh toán online tiện lợi, liền mạch.</li>
+                    </ul>
+                    <p class="mb-0 mt-3 p-3 bg-white border rounded border-start border-4 border-primary">
+                      <strong>Tại Việt Nam:</strong> Sự cạnh tranh khốc liệt giữa các ông lớn e-commerce như <em>Shopee, Lazada, Tiki</em>. Bên cạnh đó, xu hướng <strong>Shoppertainment</strong> (bán hàng qua livestream) trên <em>TikTok</em> đang định hình lại toàn bộ thói quen tiêu dùng.
+                    </p>
+                  </div>
+                  <div class="col-md-5 text-center mt-4 mt-md-0">
+                    <img src="assets/img/portfolio/app-1.jpg" alt="Ecommerce" class="img-fluid rounded shadow-sm opacity-75">
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="row gy-4 mb-5">
+          <div class="col-12 text-center mb-2">
+            <h3 class="fw-bold">Cán cân Kinh doanh số</h3>
+            <p class="text-muted">Đánh giá cơ hội và rủi ro trong môi trường kinh doanh hiện đại</p>
           </div>
           
-          <div class="col-md-6 d-flex">
-            <div class="card flex-fill border-0 shadow-sm border-start border-4 border-success">
-              <div class="card-body">
-                <h5 class="card-title fw-bold">1. Tạp chí khoa học chuyên ngành</h5>
-                <p class="card-text text-muted">Được đánh giá dựa trên quy trình phản biện vô cùng khắt khe, bao gồm nhiều thang điểm phân loại từ Q1 đến Q4</p>
+          <div class="col-md-6">
+            <div class="card h-100 border-0 shadow-sm border-top border-4" style="border-top-color: #28a745 !important;">
+              <div class="card-body p-4">
+                <h4 class="fw-bold text-success text-center mb-4"><i class="bi bi-graph-up-arrow fs-2 d-block mb-2"></i>3. Lợi ích vượt trội</h4>
+                <ul class="list-group list-group-flush">
+                  <li class="list-group-item bg-transparent px-0"><i class="bi bi-check2 text-success fw-bold me-2"></i><strong>Tiết kiệm chi phí:</strong> Triệt tiêu gánh nặng chi phí mặt bằng và vận hành vật lý.</li>
+                  <li class="list-group-item bg-transparent px-0"><i class="bi bi-check2 text-success fw-bold me-2"></i><strong>Phạm vi tiếp cận:</strong> Phá vỡ rào cản địa lý, dễ dàng vươn ra toàn quốc và toàn cầu.</li>
+                  <li class="list-group-item bg-transparent px-0"><i class="bi bi-check2 text-success fw-bold me-2"></i><strong>Khả năng mở rộng:</strong> Dễ dàng scale-up (mở rộng quy mô) hệ thống nhanh chóng.</li>
+                  <li class="list-group-item bg-transparent px-0 border-bottom-0"><i class="bi bi-check2 text-success fw-bold me-2"></i><strong>Thấu hiểu khách hàng:</strong> Thu thập và phân tích Dữ liệu khách hàng (Data Analytics) chính xác.</li>
+                </ul>
               </div>
             </div>
           </div>
 
-          <div class="col-md-6 d-flex">
-            <div class="card flex-fill border-0 shadow-sm border-start border-4 border-info">
-              <div class="card-body">
-                <h5 class="card-title fw-bold">2. Sách chuyên khảo</h5>
-                <p class="card-text text-muted">Có tính hệ thống và độ chuẩn xác tương đối cao. Tuy nhiên, tốc độ cập nhật chậm dẫn tới có thể có sai sót chưa kịp sửa chữa.</p>
-              </div>
-            </div>
-          </div>
-
-          <div class="col-md-6 d-flex">
-            <div class="card flex-fill border-0 shadow-sm border-start border-4 border-warning">
-              <div class="card-body">
-                <h5 class="card-title fw-bold">3. Kỷ yếu hội nghị quốc tế</h5>
-                <p class="card-text text-muted">Có tính cập nhật cao nhưng lại thiếu uy tín hơn so với tạp chí và sách do quá trình phản biện, kiểm tra có phần lỏng lẻo hơn.</p>
-              </div>
-            </div>
-          </div>
-
-          <div class="col-md-6 d-flex">
-            <div class="card flex-fill border-0 shadow-sm border-start border-4 border-danger">
-              <div class="card-body">
-                <h5 class="card-title fw-bold">4. Nguồn mở Internet</h5>
-                <p class="card-text text-muted">Có tính phổ cập nhất nhưng uy tín chỉ ở mức thấp và trung bình do thiếu quá trình kiểm chứng nghiêm ngặt và kiểm tra thông tin khi đăng.</p>
+          <div class="col-md-6">
+            <div class="card h-100 border-0 shadow-sm border-top border-4 border-primary">
+              <div class="card-body p-4">
+                <h4 class="fw-bold text-center mb-4" style="color: var(--accent-primary);"><i class="bi bi-shield-exclamation fs-2 d-block mb-2"></i>4. Thách thức đi kèm</h4>
+                <ul class="list-group list-group-flush">
+                  <li class="list-group-item bg-transparent px-0"><i class="bi bi-exclamation-triangle text-danger fw-bold me-2"></i><strong>Cạnh tranh khốc liệt:</strong> Rào cản gia nhập ngành thấp dẫn đến thị trường "Đại dương đỏ".</li>
+                  <li class="list-group-item bg-transparent px-0"><i class="bi bi-exclamation-triangle text-danger fw-bold me-2"></i><strong>Rủi ro bảo mật:</strong> Nạn lừa đảo trực tuyến và nguy cơ rò rỉ, mất mát dữ liệu người dùng.</li>
+                  <li class="list-group-item bg-transparent px-0"><i class="bi bi-exclamation-triangle text-danger fw-bold me-2"></i><strong>Phụ thuộc nền tảng:</strong> Rủi ro lớn khi luật chơi thay đổi hoặc tài khoản bị khóa đột ngột.</li>
+                  <li class="list-group-item bg-transparent px-0 border-bottom-0"><i class="bi bi-exclamation-triangle text-danger fw-bold me-2"></i><strong>Rào cản công nghệ:</strong> Yêu cầu cá nhân/tổ chức phải liên tục cập nhật kỹ năng số.</li>
+                </ul>
               </div>
             </div>
           </div>
@@ -143,154 +274,88 @@
 
         <div class="row gy-4 mb-5">
           <div class="col-12">
-            <h3 class="fw-bold mb-4"><i class="bi bi-table text-primary me-2"></i>III. Bảng tổng hợp đánh giá bài báo</h3>
-            
-            <div class="table-responsive shadow-sm rounded-3">
-              <table class="table table-hover table-bordered align-middle mb-0">
-                <thead class="table-dark text-center">
-                  <tr>
-                    <th scope="col" width="5%">STT</th>
-                    <th scope="col" width="25%">Tên bài báo và tác giả</th>
-                    <th scope="col" width="20%">Loại nguồn</th>
-                    <th scope="col" width="40%">Đánh giá tiêu chí độ tin cậy</th>
-                    <th scope="col" width="10%">Độ tin cậy</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  <tr>
-                    <td class="text-center fw-bold">1</td>
-                    <td><strong>Experimental investigation of supercapacitor thermal degradation under dynamic cycling</strong><br><span class="text-muted">(Chen et al., 2023)</span></td>
-                    <td class="text-center"><span class="badge bg-success">Tạp chí KH (Q1)</span></td>
-                    <td>Đăng trên tạp chí danh tiếng Applied Energy. Phương pháp nghiên cứu thực nghiệm thời gian thực vô cùng chuẩn xác, dữ liệu minh bạch, tính cập nhật cao nhất (2023).</td>
-                    <td class="text-center fs-5 fw-bold text-success">5.0</td>
-                  </tr>
-                  <tr>
-                    <td class="text-center fw-bold">2</td>
-                    <td><strong>Design and control of hybrid energy storage system for electric vehicles</strong><br><span class="text-muted">(Wang et al., 2021)</span></td>
-                    <td class="text-center"><span class="badge bg-success">Tạp chí KH (Q1)</span></td>
-                    <td>Thuộc hệ thống IEEE Transactions uy tín. Thuật toán phân phối dòng năng lượng mạch lạc, có kiểm chứng thực nghiệm mô hình phần cứng rõ ràng.</td>
-                    <td class="text-center fs-5 fw-bold text-success">4.9</td>
-                  </tr>
-                  <tr>
-                    <td class="text-center fw-bold">3</td>
-                    <td><strong>A review of supercapacitor modeling, charge management, and balancing for automotive applications</strong><br><span class="text-muted">(Zhang et al., 2019)</span></td>
-                    <td class="text-center"><span class="badge bg-success">Tạp chí KH (Q1)</span></td>
-                    <td>Đăng trên tạp chí chuyên ngành hàng đầu. Bài tổng quan có hệ thống luận giải logic rất chặt chẽ về quản lý sạc cân bằng cell tụ điện.</td>
-                    <td class="text-center fs-5 fw-bold text-success">4.9</td>
-                  </tr>
-                  <tr>
-                    <td class="text-center fw-bold">4</td>
-                    <td><strong>Electrochemical Supercapacitors: Scientific Fundamentals and Technological Applications</strong><br><span class="text-muted">(Conway, 2019)</span></td>
-                    <td class="text-center"><span class="badge bg-info text-dark">Sách chuyên khảo</span></td>
-                    <td>Viết bởi giáo sư đầu ngành, được xuất bản bởi nhà xuất bản Springer. Cung cấp nền tảng vật lý lớp kép điện hóa (EDLC) kinh điển, tính chính xác tuyệt đối.</td>
-                    <td class="text-center fs-5 fw-bold text-success">4.8</td>
-                  </tr>
-                  <tr>
-                    <td class="text-center fw-bold">5</td>
-                    <td><strong>A review on electrochemical double-layer capacitors and their applications</strong><br><span class="text-muted">(Sharma & Bhatti, 2020)</span></td>
-                    <td class="text-center"><span class="badge bg-success">Tạp chí KH (Q1)</span></td>
-                    <td>Đăng trên tạp chí Renewable and Sustainable Energy Reviews. Tổng hợp dữ liệu từ hơn 200 nguồn khác nhau, phương pháp đối chiếu số liệu mẫu mực.</td>
-                    <td class="text-center fs-5 fw-bold text-success">4.8</td>
-                  </tr>
-                  <tr>
-                    <td class="text-center fw-bold">6</td>
-                    <td><strong>Sizing and management of a supercapacitor-based hybrid energy storage system</strong><br><span class="text-muted">(Barelli et al., 2020)</span></td>
-                    <td class="text-center"><span class="badge bg-success">Tạp chí KH (Q1)</span></td>
-                    <td>Thuộc tạp chí Energy. Giải quyết bài toán tối ưu hóa kích thước tụ điện bằng công thức toán học và mô phỏng số liệu rõ ràng, thực tế.</td>
-                    <td class="text-center fs-5 fw-bold text-success">4.7</td>
-                  </tr>
-                  <tr>
-                    <td class="text-center fw-bold">7</td>
-                    <td><strong>Hybrid battery/supercapacitor energy storage system for the electric vehicles</strong><br><span class="text-muted">(Kouchachvili et al., 2018)</span></td>
-                    <td class="text-center"><span class="badge bg-success">Tạp chí KH (Q1)</span></td>
-                    <td>Đăng trên Journal of Power Sources. Có số lượng trích dẫn rất lớn (>800 lần), khẳng định vị thế học thuật cao dù tính cập nhật ở mức trung bình.</td>
-                    <td class="text-center fs-5 fw-bold text-primary">4.5</td>
-                  </tr>
-                  <tr>
-                    <td class="text-center fw-bold">8</td>
-                    <td><strong>Control strategies for DC microgrids with supercapacitors</strong><br><span class="text-muted">(Nguyen & Pham, 2021)</span></td>
-                    <td class="text-center"><span class="badge bg-warning text-dark">Kỷ yếu HN quốc tế</span></td>
-                    <td>Được thông qua bởi hội nghị chuyên ngành IEEE IECON. Đề xuất chiến lược điều khiển thiết thực nhưng quy mô thử nghiệm còn hẹp, dung lượng ngắn.</td>
-                    <td class="text-center fs-5 fw-bold text-primary">4.2</td>
-                  </tr>
-                  <tr>
-                    <td class="text-center fw-bold">9</td>
-                    <td><strong>Energy Storage: Fundamentals, Materials and Applications</strong><br><span class="text-muted">(Huggins, 2010)</span></td>
-                    <td class="text-center"><span class="badge bg-info text-dark">Sách chuyên khảo</span></td>
-                    <td>Nhà xuất bản Springer uy tín. Hệ thống công thức lý thuyết vững chắc nhưng thiếu cập nhật các đột phá công nghệ vật liệu mới (như Graphene).</td>
-                    <td class="text-center fs-5 fw-bold text-primary">4.0</td>
-                  </tr>
-                  <tr>
-                    <td class="text-center fw-bold">10</td>
-                    <td><strong>Advances in Supercapacitor Technology for Grid Storage</strong><br><span class="text-muted">(NREL, 2023)</span></td>
-                    <td class="text-center"><span class="badge bg-secondary">Báo cáo kỹ thuật</span></td>
-                    <td>Phát hành bởi Phòng thí nghiệm Năng lượng Tái tạo Quốc gia Mỹ. Số liệu thực tế vĩ mô chuẩn xác nhưng thiên về kinh tế, thiếu chiều sâu kỹ thuật.</td>
-                    <td class="text-center fs-5 fw-bold text-warning">3.8</td>
-                  </tr>
-                  <tr>
-                    <td class="text-center fw-bold">11</td>
-                    <td><strong>Modeling of Supercapacitor bank for renewable energy integration</strong><br><span class="text-muted">(Tran et al., 2020)</span></td>
-                    <td class="text-center"><span class="badge bg-warning text-dark">Kỷ yếu HN quốc tế</span></td>
-                    <td>Được đăng trong kỷ yếu IEEE ICIT. Nội dung chỉ dừng lại ở mô phỏng lý thuyết trên phần mềm MATLAB, chưa được kiểm chứng thực nghiệm phần cứng.</td>
-                    <td class="text-center fs-5 fw-bold text-warning">3.5</td>
-                  </tr>
-                  <tr>
-                    <td class="text-center fw-bold">12</td>
-                    <td><strong>Why Supercapacitors are the Future of Energy</strong><br><span class="text-muted">(Zimmerman, 2022)</span></td>
-                    <td class="text-center"><span class="badge bg-danger">Nguồn mở internet</span></td>
-                    <td>Bài viết cá nhân tự do, không qua quy trình phản biện khoa học (peer-review), không cung cấp dữ liệu thô. Chỉ có giá trị tham khảo định hướng.</td>
-                    <td class="text-center fs-5 fw-bold text-danger">3.2</td>
-                  </tr>
-                </tbody>
-              </table>
+            <div class="card border-0 shadow-sm border-start border-4 border-primary">
+              <div class="card-body p-4">
+                <h3 class="fw-bold mb-3"><i class="bi bi-server me-2"></i>5. Khai thác và Đánh giá độ tin cậy thông tin</h3>
+                <p>Để xây dựng báo cáo này, quá trình khai thác dữ liệu đã được thực hiện nghiêm ngặt. Các tài liệu thu thập từ các nguồn học thuật như <strong>Google Scholar</strong> đảm bảo độ tin cậy cao do: Có tác giả rõ ràng, được kiểm duyệt chéo (peer-reviewed) và có trích dẫn khoa học minh bạch. Ngược lại, các nguồn internet phổ thông đòi hỏi màng lọc chọn lọc kỹ càng để tránh "tin giả" (Fake news).</p>
+                
+                <h5 class="fw-bold mt-4 mb-3 text-dark">Bảng thống kê 10 nguồn tài liệu tham chiếu:</h5>
+                <div class="table-responsive rounded shadow-sm border">
+                  <table class="table table-hover table-bordered align-middle mb-0 text-center">
+                    <thead class="table-dark">
+                      <tr>
+                        <th scope="col" width="5%">STT</th>
+                        <th scope="col" class="text-start">Tên Tài Liệu</th>
+                        <th scope="col">Nguồn Khai Thác</th>
+                        <th scope="col">Năm</th>
+                        <th scope="col">Độ Tin Cậy</th>
+                        <th scope="col">Nhận Xét</th>
+                      </tr>
+                    </thead>
+                    <tbody class="bg-white">
+                      <tr><td>1</td><td class="text-start fw-bold">Digital Business Strategy</td><td>Google Scholar</td><td>2021</td><td><span class="badge bg-success">Cao</span></td><td>Bài báo khoa học</td></tr>
+                      <tr><td>2</td><td class="text-start fw-bold">E-commerce Trends</td><td>Google Scholar</td><td>2022</td><td><span class="badge bg-success">Cao</span></td><td>Nhiều trích dẫn</td></tr>
+                      <tr><td>3</td><td class="text-start fw-bold">Online Business Growth</td><td>Tạp chí Khoa Học</td><td>2020</td><td><span class="badge bg-success">Cao</span></td><td>Uy tín</td></tr>
+                      <tr><td>4</td><td class="text-start fw-bold">Digital Marketing</td><td>Sách chuyên ngành</td><td>2019</td><td><span class="badge bg-success">Cao</span></td><td>Kiến thức nền tảng</td></tr>
+                      <tr><td>5</td><td class="text-start fw-bold">Social Commerce</td><td>Google Scholar</td><td>2023</td><td><span class="badge bg-success">Cao</span></td><td>Cập nhật mới nhất</td></tr>
+                      <tr><td>6</td><td class="text-start fw-bold">Báo cáo kinh tế số Việt Nam</td><td>Báo cáo nhà nước</td><td>2023</td><td><span class="badge bg-success">Cao</span></td><td>Chính thống, vĩ mô</td></tr>
+                      <tr><td>7</td><td class="text-start fw-bold">TikTok Business Insights</td><td>Website hãng</td><td>2023</td><td><span class="badge bg-warning text-dark">Trung bình</span></td><td>Xu hướng mới</td></tr>
+                      <tr><td>8</td><td class="text-start fw-bold">Facebook Marketing Guide</td><td>Website hãng</td><td>2021</td><td><span class="badge bg-warning text-dark">Trung bình</span></td><td>Phổ biến thực tiễn</td></tr>
+                      <tr><td>9</td><td class="text-start fw-bold">E-wallet Việt Nam</td><td>Báo điện tử</td><td>2022</td><td><span class="badge bg-warning text-dark">Trung bình</span></td><td>Tin tức có kiểm chứng</td></tr>
+                      <tr><td>10</td><td class="text-start fw-bold">Digital Economy VN</td><td>Báo cáo nghiên cứu</td><td>2023</td><td><span class="badge bg-success">Cao</span></td><td>Nguồn chính thống</td></tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
             </div>
           </div>
         </div>
 
-        <div class="row">
-          <div class="col-12">
-            <h3 class="fw-bold mb-4"><i class="bi bi-journal-text text-primary me-2"></i>IV. Danh mục tài liệu tham khảo</h3>
-            <div class="bg-light p-4 rounded-3 shadow-sm">
-              <ol class="mb-0 text-muted lh-lg">
-                <li>Barelli, L., Bidini, G., Pelagalli, L. và Zuccari, A., 2020. 'Sizing and management of a supercapacitor-based hybrid energy storage system', <em>Energy</em>, 193, tr. 116709.</li>
-                <li>Chen, H., Liu, J. và Zhao, X., 2023. 'Experimental investigation of supercapacitor thermal degradation under dynamic cycling', <em>Applied Energy</em>, 312, tr. 118742.</li>
-                <li>Conway, B.E., 2019. <em>Electrochemical Supercapacitors: Scientific Fundamentals and Technological Applications</em>. New York: Springer.</li>
-                <li>Huggins, R.A., 2010. <em>Energy Storage: Fundamentals, Materials and Applications</em>. Cham: Springer.</li>
-                <li>Kouchachvili, L., Yaïci, W. và Entchev, E., 2018. 'Hybrid battery/supercapacitor energy storage system for the electric vehicles', <em>Journal of Power Sources</em>, 374, tr. 237-248.</li>
-                <li>Nguyen, V.T. và Pham, M.T., 2021. 'Control strategies for DC microgrids with supercapacitors'. <em>IECON 2021 – 47th Annual Conference of the IEEE Industrial Electronics Society</em>, tr. 450-455.</li>
-                <li>NREL (National Renewable Energy Laboratory), 2023. <em>Advances in Supercapacitor Technology for Grid Storage</em>. [Trực tuyến] NREL Technical Report.</li>
-                <li>Sharma, P. và Bhatti, T.S., 2020. 'A review on electrochemical double-layer capacitors and their applications', <em>Renewable and Sustainable Energy Reviews</em>, 126, tr. 109846.</li>
-                <li>Tran, H.N., Nguyen, T.D. và Le, H.M., 2020. 'Modeling of Supercapacitor bank for renewable energy integration'. <em>2020 IEEE International Conference on Industrial Technology (ICIT)</em>, tr. 112-117.</li>
-                <li>Wang, Y., Sun, Z. và Chen, Z., 2021. 'Design and control of hybrid energy storage system for electric vehicles', <em>IEEE Transactions on Industrial Electronics</em>, 68(8), tr. 7114-7123.</li>
-                <li>Zhang, L., Hu, X., Wang, Z., Sun, F. và Dorrell, D.G., 2019. 'A review of supercapacitor modeling, charge management, and balancing for automotive applications', <em>Renewable and Sustainable Energy Reviews</em>, 81, tr. 149-168.</li>
-                <li>Zimmerman, A., 2022. <em>Why Supercapacitors are the Future of Energy</em>. CleanEnergyTech Blog. [Trực tuyến].</li>
+        <div class="row gy-4">
+          <div class="col-md-6">
+            <div class="bg-light p-4 rounded shadow-sm h-100">
+              <h4 class="fw-bold mb-3"><i class="bi bi-lightbulb text-warning fs-3 me-2"></i>6. Kết luận</h4>
+              <p class="lh-lg mb-0">
+                Kinh doanh số không chỉ là một trào lưu nhất thời mà là xu hướng tất yếu của xã hội hiện đại. Việc chủ động nắm bắt cơ hội, khai thác triệt để Dữ liệu và dũng cảm vượt qua các thách thức về công nghệ sẽ là "chìa khóa vàng" giúp cá nhân và doanh nghiệp phát triển bền vững, giữ vững vị thế cạnh tranh trong kỷ nguyên số.
+              </p>
+            </div>
+          </div>
+
+          <div class="col-md-6">
+            <div class="bg-white border p-4 rounded shadow-sm h-100">
+              <h5 class="fw-bold mb-3 border-bottom pb-2" style="color: var(--accent-primary);"><i class="bi bi-journal-text me-2"></i>Tài liệu tham khảo chi tiết</h5>
+              <ol class="small text-muted ps-3 lh-lg mb-0">
+                <li>Chaffey, D. (2021). <em>Digital Business and E-Commerce Management</em>. Pearson Education.</li>
+                <li>Laudon, K.C. & Traver, C.G. (2022). <em>E-commerce: Business, Technology, Society</em>. Pearson.</li>
+                <li>Turban, E., et al. (2020). <em>Electronic Commerce 2020: A Managerial and Social Networks Perspective</em>. Springer.</li>
+                <li>Kotler, P., et al. (2019). <em>Marketing 4.0: Moving from Traditional to Digital</em>. Wiley.</li>
+                <li>Hajli, N. (2023). 'Social commerce: The role of social media in online business', <em>Int. Journal of Information Management</em>.</li>
+                <li>Google, Temasek & Bain (2023). <em>e-Conomy SEA 2023 Report</em>.</li>
+                <li>TikTok (2023). <em>TikTok for Business: Marketing Insights</em>.</li>
+                <li>Meta Platforms (2021). <em>Facebook Marketing Guide</em>.</li>
+                <li>NHNN Việt Nam (2022). <em>Báo cáo về thanh toán điện tử tại VN</em>.</li>
+                <li>Bộ TT&TT (2023). <em>Báo cáo kinh tế số Việt Nam</em>.</li>
               </ol>
             </div>
           </div>
         </div>
 
       </div>
+    </section>
 
-    </section></main>
+  </main>
 
-  <footer id="footer" class="footer position-relative light-background">
-
+  <footer id="footer" class="footer position-relative" style="background-color: var(--main-surface) !important; border-top: 1px solid #eaeaea;">
   </footer>
 
-  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center" style="background-color: var(--accent-primary);"><i class="bi bi-arrow-up-short" style="color: #fff;"></i></a>
 
   <div id="preloader"></div>
 
   <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-  <script src="assets/vendor/php-email-form/validate.js"></script>
   <script src="assets/vendor/aos/aos.js"></script>
-  <script src="assets/vendor/typed.js/typed.umd.js"></script>
-  <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
-  <script src="assets/vendor/waypoints/noframework.waypoints.js"></script>
   <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
-  <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
   <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
-
   <script src="assets/js/main.js"></script>
 
 </body>
